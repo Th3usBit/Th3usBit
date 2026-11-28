@@ -49,12 +49,12 @@ Calendário econômico em globo 3D<br>
 <a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Orbis ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/orbis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Orbis"></picture></a>
 </td>
 <td align="center" width="50%" valign="top">
-<a href="https://th3usbit.github.io/rumo-ao-junior/"><img src="assets/capa-rumo.jpg" width="100%" alt="Rumo ao Júnior"></a>
+<a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/capa-rumo.jpg" width="100%" alt="Rumo ao Júnior"></a>
 <h3>Rumo ao Júnior</h3>
 Estudo para a vaga de dev júnior<br>
 <sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.</sub><br><br>
 <code>JavaScript</code> <code>SM-2</code> <code>Playwright</code><br><br>
-<a href="https://th3usbit.github.io/rumo-ao-junior/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
+<a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
 </td>
 </tr>
 </table>
