@@ -44,7 +44,7 @@ Tesouro Direto com dados oficiais<br>
 <a href="https://th3usbit.github.io/orbis/"><img src="https://raw.githubusercontent.com/Th3usBit/orbis/main/.github/assets/capa.jpg" width="100%" alt="Orbis"></a>
 <h3>Orbis</h3>
 Calendário econômico em globo 3D<br>
-<sub>Eventos no país onde acontecem, em 3 idiomas.<br>Testado em <b>3 sistemas e 3 navegadores</b>.</sub><br><br>
+<sub>Eventos no país onde acontecem, em 3 idiomas.<br>Testado em <b>3 sistemas e 3 navegadores</b>.<br>Exporta os eventos em CSV e ICS.</sub><br><br>
 <code>three.js</code> <code>WebGL</code> <code>JavaScript</code> <code>Python</code><br><br>
 <a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Orbis ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/orbis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Orbis"></picture></a>
 </td>
@@ -52,7 +52,7 @@ Calendário econômico em globo 3D<br>
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/capa-rumo.jpg" width="100%" alt="Rumo ao Júnior"></a>
 <h3>Rumo ao Júnior</h3>
 Estudo para a vaga de dev júnior<br>
-<sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.</sub><br><br>
+<sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.<br>Abre com um exemplo: semana 4, <b>64% do plano</b>.</sub><br><br>
 <code>JavaScript</code> <code>SM-2</code> <code>Playwright</code><br><br>
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
 </td>
