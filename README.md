@@ -22,31 +22,39 @@ React · TypeScript · Node.js · Java/Spring Boot · Python
 
 <table align="center">
 <tr>
-<td align="center" width="50%">
-<a href="https://th3usbit.github.io/fluxo-controle-financeiro/"><img src="https://raw.githubusercontent.com/Th3usBit/fluxo-controle-financeiro/main/.github/assets/capa.jpg" width="100%" alt="Fluxo"></a><br>
-<b><a href="https://github.com/Th3usBit/fluxo-controle-financeiro">Fluxo</a></b> · controle financeiro pessoal<br>
-Next.js, Express, TypeScript e SQLite<br><br>
-<a href="https://th3usbit.github.io/fluxo-controle-financeiro/"><img src="assets/ver-ao-vivo.svg" height="34" alt="Ver o Fluxo ao vivo"></a>
+<td align="center" width="50%" valign="top">
+<a href="https://th3usbit.github.io/fluxo-controle-financeiro/"><img src="https://raw.githubusercontent.com/Th3usBit/fluxo-controle-financeiro/main/.github/assets/capa.jpg" width="100%" alt="Fluxo"></a>
+<h3>Fluxo</h3>
+Controle financeiro pessoal<br>
+<sub>Receitas, despesas e saldo em um painel.<br><b>37 testes</b> no front e no back, com CI.</sub><br><br>
+<code>Next.js</code> <code>Express</code> <code>TypeScript</code> <code>SQLite</code><br><br>
+<a href="https://th3usbit.github.io/fluxo-controle-financeiro/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Fluxo ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/fluxo-controle-financeiro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Fluxo"></picture></a>
 </td>
-<td align="center" width="50%">
-<a href="https://th3usbit.github.io/curva/"><img src="https://raw.githubusercontent.com/Th3usBit/curva/main/docs/capa.jpg" width="100%" alt="Curva"></a><br>
-<b><a href="https://github.com/Th3usBit/curva">Curva</a></b> · Tesouro Direto com dados oficiais<br>
-Python e JavaScript, sem servidor<br><br>
-<a href="https://th3usbit.github.io/curva/"><img src="assets/ver-ao-vivo.svg" height="34" alt="Ver a Curva ao vivo"></a>
+<td align="center" width="50%" valign="top">
+<a href="https://th3usbit.github.io/curva/"><img src="https://raw.githubusercontent.com/Th3usBit/curva/main/docs/capa.jpg" width="100%" alt="Curva"></a>
+<h3>Curva</h3>
+Tesouro Direto com dados oficiais<br>
+<sub>Títulos, simulador de venda e rendimento.<br><b>66 testes</b> em Python e JS, sem servidor.</sub><br><br>
+<code>Python</code> <code>JavaScript</code> <code>GitHub Actions</code><br><br>
+<a href="https://th3usbit.github.io/curva/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver a Curva ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/curva"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código da Curva"></picture></a>
 </td>
 </tr>
 <tr>
-<td align="center" width="50%">
-<a href="https://th3usbit.github.io/orbis/"><img src="https://raw.githubusercontent.com/Th3usBit/orbis/main/.github/assets/capa.jpg" width="100%" alt="Orbis"></a><br>
-<b><a href="https://github.com/Th3usBit/orbis">Orbis</a></b> · calendário econômico em globo 3D<br>
-three.js e WebGL, sem chave de API, em 3 idiomas<br><br>
-<a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="34" alt="Ver o Orbis ao vivo"></a>
+<td align="center" width="50%" valign="top">
+<a href="https://th3usbit.github.io/orbis/"><img src="https://raw.githubusercontent.com/Th3usBit/orbis/main/.github/assets/capa.jpg" width="100%" alt="Orbis"></a>
+<h3>Orbis</h3>
+Calendário econômico em globo 3D<br>
+<sub>Eventos no país onde acontecem, em 3 idiomas.<br>Testado em <b>3 sistemas e 3 navegadores</b>.</sub><br><br>
+<code>three.js</code> <code>WebGL</code> <code>JavaScript</code> <code>Python</code><br><br>
+<a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Orbis ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/orbis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Orbis"></picture></a>
 </td>
-<td align="center" width="50%">
-<a href="https://th3usbit.github.io/rumo-ao-junior/"><img src="assets/capa-rumo.jpg" width="100%" alt="Rumo ao Júnior: seis semanas até a prova de dev júnior. Painel de estudo do site."></a><br>
-<b><a href="https://github.com/Th3usBit/rumo-ao-junior">Rumo ao Júnior</a></b> · estudo para dev júnior<br>
-Flashcards, simulados e SM-2, no navegador<br><br>
-<a href="https://th3usbit.github.io/rumo-ao-junior/"><img src="assets/ver-ao-vivo.svg" height="34" alt="Ver o Rumo ao Júnior ao vivo"></a>
+<td align="center" width="50%" valign="top">
+<a href="https://th3usbit.github.io/rumo-ao-junior/"><img src="assets/capa-rumo.jpg" width="100%" alt="Rumo ao Júnior"></a>
+<h3>Rumo ao Júnior</h3>
+Estudo para a vaga de dev júnior<br>
+<sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.</sub><br><br>
+<code>JavaScript</code> <code>SM-2</code> <code>Playwright</code><br><br>
+<a href="https://th3usbit.github.io/rumo-ao-junior/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
 </td>
 </tr>
 </table>
