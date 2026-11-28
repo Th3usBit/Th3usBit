@@ -14,7 +14,16 @@ React · TypeScript · Node.js · Java/Spring Boot · Python
 
 <h2 align="center">Sobre</h2>
 
-<p align="center">Entrego software testado, acessível e no ar. Do front-end (React, Next.js, three.js) ao back-end (Java/Spring Boot, Node.js, Rust, C++), com IA aplicada (RAG e LLM local).<br>Na MSTech, criei automações e agentes de integração em Python e JavaScript.<br>Cursando Análise e Desenvolvimento de Sistemas na UNISAGRADO. Procuro minha primeira vaga de desenvolvedor.</p>
+<p align="center">Construo software do começo ao fim, coloco no ar e deixo os testes e o CI abertos.</p>
+
+<p align="center">
+<b>Front-end:</b> React e Next.js no Fluxo; JavaScript puro, sem framework, no Rumo ao Júnior e no Orbis, com globo 3D em three.js e WebGL.<br>
+<b>Back-end e dados:</b> API em Express e TypeScript com SQLite; coletores em Python que atualizam sites estáticos pelo GitHub Actions, sem servidor.<br>
+<b>Sistemas:</b> no Olho de Deus, serviços em C++20, Rust e Java 21 que se comunicam por Redpanda, com contratos testados nas três linguagens e monitoramento em Prometheus e Grafana.<br>
+<b>Qualidade:</b> testes unitários, testes E2E com Playwright e CI em Ubuntu, Windows e macOS.
+</p>
+
+<p align="center">Na MSTech, criei automações e agentes de integração em Python e JavaScript. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e procuro minha primeira vaga de desenvolvedor.</p>
 
 <h2 align="center">Projetos no ar</h2>
 
