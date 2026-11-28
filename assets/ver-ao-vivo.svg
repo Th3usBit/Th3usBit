@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 36" width="150" height="36" role="img" aria-label="Ver ao vivo">
+  <title>Ver ao vivo</title>
+  <style>
+    text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+    @keyframes pulso{50%{opacity:.35}}
+    @media (prefers-reduced-motion:no-preference){.vivo{animation:pulso 2.4s ease-in-out infinite}}
+  </style>
+  <rect width="150" height="36" rx="5" fill="#0f6b3a"/>
+  <circle class="vivo" cx="22" cy="18" r="5" fill="#7ee2a8"/>
+  <text x="36" y="23.5" font-size="15" font-weight="700" fill="#ffffff">Ver ao vivo</text>
+</svg>
