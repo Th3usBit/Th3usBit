@@ -3,7 +3,7 @@
     GITHUB_TOKEN=... python scripts/atividade.py
 
 Só biblioteca padrão. Usa apenas dados públicos: o calendário de contribuições (o mesmo número que o
-perfil mostra para quem não está logado), os pull requests e as linguagens dos repositórios públicos.
+perfil mostra para quem não está logado), os e as linguagens dos repositórios públicos.
 Gera quatro arquivos: computador e celular, cada um em tema claro e escuro.
 """
 import json
@@ -42,7 +42,7 @@ def api(url, corpo=None):
 
 def coletar():
     q = """query($u:String!){user(login:$u){
-      contributionsCollection{totalPullRequestContributions
+      contributionsCollection{
         contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
     u = api("https://api.github.com/graphql", {"query": q, "variables": {"u": USUARIO}})["data"]["user"]
     cc = u["contributionsCollection"]
@@ -62,7 +62,7 @@ def coletar():
     return {
         "total": cc["contributionCalendar"]["totalContributions"],
         "dias_ativos": sum(1 for d in dias if d["contributionCount"] > 0),
-        "prs": cc["totalPullRequestContributions"],
+        "ult30": sum(d["contributionCount"] for d in dias[-30:]),
         "meses": [(MESES[int(m[5:7]) - 1], v) for m, v in ultimos],
         "langs": [(l, n / total_b) for l, n in top],
         "atualizado": datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y"),
@@ -76,12 +76,12 @@ def fmt(n):
 def svg(d, t, celular):
     W = 420 if celular else 880
     alt = (f"Atividade no GitHub: {fmt(d['total'])} contribuições no último ano, {d['dias_ativos']} dias com atividade, "
-           f"{d['prs']} pull requests; contribuições por mês: " + ", ".join(f"{m} {v}" for m, v in d["meses"]))
+           f"{fmt(d['ult30'])} nos últimos 30 dias; contribuições por mês: " + ", ".join(f"{m} {v}" for m, v in d["meses"]))
     p = []
     add = p.append
     # números
     nums = [(fmt(d["total"]), "contribuições", "no último ano"), (str(d["dias_ativos"]), "dias ativos", "com contribuições"),
-            (str(d["prs"]), "pull requests", "no último ano")]
+            (fmt(d["ult30"]), "nos últimos", "30 dias")]
     if celular:
         col_w, y_num = W / 3, 58
         for i, (n, r, s) in enumerate(nums):
