@@ -60,16 +60,16 @@ Estudo para a vaga de dev júnior<br>
 </tr>
 </table>
 
-<p align="center">Também tenho o <b>Olho de Deus</b>, um robô de trading em simulação com monitoramento e testes de caos.<br>O código é privado, então não está listado aqui.</p>
+<p align="center">Também desenvolvo o <b>Olho de Deus</b>, um robô de trading em simulação, com monitoramento em Prometheus e Grafana e testes de caos.<br>O código é privado, por isso ele não aparece na lista acima.</p>
 
 <h2 align="center">Como eu trabalho</h2>
 
 <p align="center">
-<b>Testes primeiro:</b> mais de 200 testes automatizados, 160 de ponta a ponta e 25 experimentos de caos nos meus projetos.<br>
+<b>Testes primeiro:</b> mais de 200 testes automatizados, 160 de ponta a ponta e 25 experimentos de caos.<br>
 <b>Acessível e documentado:</b> cada projeto tem README com capa, como rodar e como funciona.<br>
-<b>Automação com CI:</b> deploy e atualização de dados por GitHub Actions.
+<b>CI automatizado:</b> deploy e atualização de dados pelo GitHub Actions.
 </p>
 
 <h2 align="center">Contato</h2>
 
-<p align="center">Aberto a vagas de desenvolvedor júnior (full stack, front-end ou back-end) e de automação.<br>O melhor jeito de falar comigo é pelo <a href="https://www.linkedin.com/in/matheusbitencourt-dev/">LinkedIn</a>.</p>
+<p align="center">Aberto a vagas de desenvolvedor full stack júnior, e também de front-end ou back-end.<br>O melhor jeito de falar comigo é pelo <a href="https://www.linkedin.com/in/matheusbitencourt-dev/">LinkedIn</a>.</p>
