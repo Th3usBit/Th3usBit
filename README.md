@@ -14,7 +14,7 @@ React · TypeScript · Node.js · Java/Spring Boot · Python
 
 <h2 align="center">Sobre</h2>
 
-<p align="center">Construo software do começo ao fim, coloco no ar e deixo os testes e o CI abertos.</p>
+<p align="center">Desenvolvedor Full Stack Júnior que entrega aplicações completas, do front-end ao banco de dados. Tenho 4 projetos publicados, com código aberto e mais de 200 testes automatizados.</p>
 
 <p align="center">
 <b>Front-end:</b> React e Next.js no Fluxo; JavaScript puro, sem framework, no Rumo ao Júnior e no Orbis, com globo 3D em three.js e WebGL.<br>
@@ -23,7 +23,9 @@ React · TypeScript · Node.js · Java/Spring Boot · Python
 <b>Qualidade:</b> testes unitários, testes E2E com Playwright e CI em Ubuntu, Windows e macOS.
 </p>
 
-<p align="center">Na MSTech, criei automações e agentes de integração em Python e JavaScript. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e procuro minha primeira vaga de desenvolvedor.</p>
+<p align="center">No estágio na MSTech, desenvolvi funcionalidades de ponta a ponta em Java e Angular, com PostgreSQL e RabbitMQ, e automatizei testes com Cypress, Selenium e Playwright, com CI no GitHub Actions. Uso IA no desenvolvimento (Claude Code) e valido cada entrega com testes.</p>
+
+<p align="center">Trago 2 anos de negociação de crédito com metas, que me deram comunicação clara e organização sob pressão. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO, concluí 5 bootcamps e busco minha primeira vaga como desenvolvedor full stack júnior.</p>
 
 <h2 align="center">Projetos no ar</h2>
 
