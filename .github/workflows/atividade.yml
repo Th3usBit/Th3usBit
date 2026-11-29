@@ -1,0 +1,33 @@
+name: Atividade do perfil
+
+on:
+  schedule:
+    - cron: "0 9 * * *"   # todo dia às 6h de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar as imagens de atividade
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/atividade.py
+      - name: Publicar se mudou
+        run: |
+          git add assets/atividade*.svg
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Atualiza a atividade do perfil"
+            git push
+          fi

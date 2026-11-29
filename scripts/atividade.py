@@ -1,0 +1,155 @@
+"""Gera assets/atividade*.svg com a atividade pública da conta Th3usBit no GitHub.
+
+    GITHUB_TOKEN=... python scripts/atividade.py
+
+Só biblioteca padrão. Usa apenas dados públicos: o calendário de contribuições (o mesmo número que o
+perfil mostra para quem não está logado), os pull requests e as linguagens dos repositórios públicos.
+Gera quatro arquivos: computador e celular, cada um em tema claro e escuro.
+"""
+import json
+import os
+import urllib.request
+from collections import OrderedDict
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+USUARIO = "Th3usBit"
+RAIZ = Path(__file__).resolve().parent.parent
+ASSETS = RAIZ / "assets"
+MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+# cores das linguagens iguais às do próprio GitHub (linguist)
+COR_LING = {"JavaScript": "#f1e05a", "TypeScript": "#3178c6", "Python": "#3572A5", "CSS": "#663399",
+            "HTML": "#e34c26", "Shell": "#89e051", "Batchfile": "#C1F12E"}
+TEMAS = {
+    "": dict(bg="#f6f8fa", borda="#d1d9e0", num="#1a7f37", txt="#1f2328", mudo="#59636e",
+             barra="#2da44e", barra_fraca="#aceebb", grade="#d1d9e0"),
+    "-escuro": dict(bg="#151b23", borda="#3d444d", num="#3fb950", txt="#f0f6fc", mudo="#9198a1",
+                    barra="#2ea043", barra_fraca="#0e4429", grade="#3d444d"),
+}
+FONTE = '-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif'
+
+
+def api(url, corpo=None):
+    token = os.environ.get("GITHUB_TOKEN", "")
+    cab = {"User-Agent": "perfil-atividade", "Accept": "application/vnd.github+json"}
+    if token:
+        cab["Authorization"] = f"Bearer {token}"
+    dados = json.dumps(corpo).encode() if corpo is not None else None
+    req = urllib.request.Request(url, data=dados, headers=cab)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def coletar():
+    q = """query($u:String!){user(login:$u){
+      contributionsCollection{totalPullRequestContributions
+        contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
+    u = api("https://api.github.com/graphql", {"query": q, "variables": {"u": USUARIO}})["data"]["user"]
+    cc = u["contributionsCollection"]
+    dias = [d for w in cc["contributionCalendar"]["weeks"] for d in w["contributionDays"]]
+    por_mes = OrderedDict()
+    for d in dias:
+        por_mes[d["date"][:7]] = por_mes.get(d["date"][:7], 0) + d["contributionCount"]
+    ultimos = list(por_mes.items())[-6:]
+    langs = {}
+    for repo in api(f"https://api.github.com/users/{USUARIO}/repos?per_page=100&type=owner"):
+        if repo["fork"] or repo["private"] or repo["name"] == USUARIO:
+            continue
+        for ling, n in api(repo["languages_url"]).items():
+            langs[ling] = langs.get(ling, 0) + n
+    total_b = sum(langs.values()) or 1
+    top = sorted(langs.items(), key=lambda x: -x[1])[:5]
+    return {
+        "total": cc["contributionCalendar"]["totalContributions"],
+        "dias_ativos": sum(1 for d in dias if d["contributionCount"] > 0),
+        "prs": cc["totalPullRequestContributions"],
+        "meses": [(MESES[int(m[5:7]) - 1], v) for m, v in ultimos],
+        "langs": [(l, n / total_b) for l, n in top],
+        "atualizado": datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y"),
+    }
+
+
+def fmt(n):
+    return f"{n:,}".replace(",", ".")
+
+
+def svg(d, t, celular):
+    W = 420 if celular else 880
+    alt = (f"Atividade no GitHub: {fmt(d['total'])} contribuições no último ano, {d['dias_ativos']} dias com atividade, "
+           f"{d['prs']} pull requests; contribuições por mês: " + ", ".join(f"{m} {v}" for m, v in d["meses"]))
+    p = []
+    add = p.append
+    # números
+    nums = [(fmt(d["total"]), "contribuições", "no último ano"), (str(d["dias_ativos"]), "dias ativos", "com contribuições"),
+            (str(d["prs"]), "pull requests", "no último ano")]
+    if celular:
+        col_w, y_num = W / 3, 58
+        for i, (n, r, s) in enumerate(nums):
+            cx = col_w * i + col_w / 2
+            add(f'<text x="{cx:.0f}" y="{y_num}" font-size="30" font-weight="700" fill="{t["num"]}" text-anchor="middle">{n}</text>')
+            add(f'<text x="{cx:.0f}" y="{y_num+22}" font-size="13" font-weight="600" fill="{t["txt"]}" text-anchor="middle">{r}</text>')
+            add(f'<text x="{cx:.0f}" y="{y_num+39}" font-size="11" fill="{t["mudo"]}" text-anchor="middle">{s}</text>')
+        gx, gy, gw, gh = 24, 150, W - 48, 120
+    else:
+        for i, (n, r, s) in enumerate(nums):
+            y = 64 + i * 66
+            add(f'<text x="32" y="{y}" font-size="34" font-weight="700" fill="{t["num"]}">{n}</text>')
+            add(f'<text x="{32 + 21 * len(n) + 10}" y="{y-14}" font-size="15" font-weight="600" fill="{t["txt"]}">{r}</text>')
+            add(f'<text x="{32 + 21 * len(n) + 10}" y="{y+3}" font-size="13" fill="{t["mudo"]}">{s}</text>')
+        add(f'<line x1="300" y1="24" x2="300" y2="216" stroke="{t["grade"]}"/>')
+        gx, gy, gw, gh = 336, 44, W - 336 - 32, 150
+    # barras por mês
+    add(f'<text x="{gx}" y="{gy - 14}" font-size="13" font-weight="600" fill="{t["txt"]}">Contribuições por mês</text>')
+    vmax = max(v for _, v in d["meses"]) or 1
+    n = len(d["meses"])
+    passo = gw / n
+    larg = passo * 0.56
+    base = gy + gh
+    add(f'<line x1="{gx}" y1="{base}" x2="{gx + gw}" y2="{base}" stroke="{t["grade"]}"/>')
+    for i, (m, v) in enumerate(d["meses"]):
+        h = max(2, (gh - 26) * v / vmax)
+        x = gx + passo * i + (passo - larg) / 2
+        cor = t["barra"] if i == n - 1 or v >= vmax * 0.5 else t["barra_fraca"]
+        add(f'<rect x="{x:.1f}" y="{base - h:.1f}" width="{larg:.1f}" height="{h:.1f}" rx="3" fill="{cor}"/>')
+        add(f'<text x="{x + larg / 2:.1f}" y="{base - h - 6:.1f}" font-size="12" font-weight="600" fill="{t["txt"]}" text-anchor="middle">{v}</text>')
+        add(f'<text x="{x + larg / 2:.1f}" y="{base + 17}" font-size="12" fill="{t["mudo"]}" text-anchor="middle">{m}</text>')
+    # linguagens
+    ly = base + 46
+    add(f'<text x="{24 if celular else 32}" y="{ly}" font-size="13" font-weight="600" fill="{t["txt"]}">Linguagens nos repositórios públicos</text>')
+    bx, bw, by = (24 if celular else 32), W - (48 if celular else 64), ly + 12
+    add(f'<clipPath id="barra"><rect x="{bx}" y="{by}" width="{bw}" height="10" rx="5"/></clipPath><g clip-path="url(#barra)">')
+    x = bx
+    for ling, frac in d["langs"]:
+        w = bw * frac
+        add(f'<rect x="{x:.1f}" y="{by}" width="{w + 0.5:.1f}" height="10" fill="{COR_LING.get(ling, t["mudo"])}"/>')
+        x += w
+    add("</g>")
+    lx, lyy = bx, by + 32
+    for ling, frac in d["langs"]:
+        rot = f"{ling} {frac * 100:.0f}%".replace(".", ",")
+        w_rot = 18 + len(rot) * 7.2
+        if lx + w_rot > bx + bw:
+            lx, lyy = bx, lyy + 20
+        add(f'<circle cx="{lx + 5}" cy="{lyy - 4}" r="5" fill="{COR_LING.get(ling, t["mudo"])}"/>')
+        add(f'<text x="{lx + 15}" y="{lyy}" font-size="12" fill="{t["mudo"]}">{rot}</text>')
+        lx += w_rot + 14
+    H = lyy + 34
+    add(f'<text x="{W - (24 if celular else 32)}" y="{H - 12}" font-size="11" fill="{t["mudo"]}" text-anchor="end">'
+        f'Atualizado em {d["atualizado"]} · dados públicos da API do GitHub</text>')
+    topo = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{alt}">',
+            f"<title>{alt}</title>", f"<style>text{{font-family:{FONTE}}}</style>",
+            f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="8" fill="{t["bg"]}" stroke="{t["borda"]}" stroke-width="1.5"/>']
+    return "\n".join(topo + p + ["</svg>"]) + "\n"
+
+
+def main():
+    d = coletar()
+    ASSETS.mkdir(exist_ok=True)
+    for suf, t in TEMAS.items():
+        (ASSETS / f"atividade{suf}.svg").write_text(svg(d, t, False), encoding="utf-8")
+        (ASSETS / f"atividade-cel{suf}.svg").write_text(svg(d, t, True), encoding="utf-8")
+    print(json.dumps({k: v for k, v in d.items()}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

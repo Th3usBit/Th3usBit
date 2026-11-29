@@ -60,14 +60,23 @@ Estudo para a vaga de dev júnior<br>
 </tr>
 </table>
 
-<p align="center">Também desenvolvo o <b>Olho de Deus</b>, um robô de trading em simulação, com monitoramento em Prometheus e Grafana e testes de caos.<br>O código é privado, por isso ele não aparece na lista acima.</p>
-
-<h2 align="center">Como eu trabalho</h2>
+<h2 align="center">Atividade no GitHub</h2>
 
 <p align="center">
-<b>Testes primeiro:</b> mais de 200 testes automatizados, 160 de ponta a ponta e 25 experimentos de caos.<br>
-<b>Acessível e documentado:</b> cada projeto tem README com capa, como rodar e como funciona.<br>
-<b>CI automatizado:</b> deploy e atualização de dados pelo GitHub Actions.
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/atividade-cel-escuro.svg">
+<source media="(max-width: 600px)" srcset="assets/atividade-cel.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/atividade-escuro.svg">
+<img src="assets/atividade.svg" width="100%" alt="Atividade pública no GitHub: contribuições no último ano, dias ativos, pull requests, contribuições por mês e linguagens">
+</picture>
+</p>
+
+<h2 align="center">Estudando agora</h2>
+
+<p align="center">
+<b>Olho de Deus:</b> construindo o pipeline de dados e machine learning em Python e os serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
+<b>AWS:</b> colocar uma aplicação full stack na nuvem, com EC2 ou Lambda, S3, RDS e IAM.<br>
+<b>LLM dentro de um app:</b> chamar um modelo de linguagem pelo back-end de um projeto meu, por exemplo para categorizar despesas no Fluxo.
 </p>
 
 <h2 align="center">Contato</h2>
