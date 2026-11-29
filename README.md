@@ -1,14 +1,4 @@
-<div align="center">
 
-# Matheus Bitencourt
-
-**Desenvolvedor Full Stack Júnior** · Bauru, SP · presencial, híbrido ou remoto
-
-React · TypeScript · Node.js · Java/Spring Boot · Python
-
-*Código testado, automação e IA aplicada.*
-
-[LinkedIn](https://www.linkedin.com/in/matheusbitencourt-dev/)
 
 </div>
 
