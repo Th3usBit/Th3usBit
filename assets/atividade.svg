@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 318" width="880" height="318" role="img" aria-label="Atividade no GitHub: 1.929 contribuições no último ano, 86 dias com atividade, 67 pull requests; contribuições por mês: jun 44, jul 27, ago 135, set 403, out 639, nov 680">
-<title>Atividade no GitHub: 1.929 contribuições no último ano, 86 dias com atividade, 67 pull requests; contribuições por mês: jun 44, jul 27, ago 135, set 403, out 639, nov 680</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 318" width="880" height="318" role="img" aria-label="Atividade no GitHub: 1.931 contribuições no último ano, 86 dias com atividade, 9 pull requests; contribuições por mês: jun 44, jul 27, ago 135, set 403, out 639, nov 682">
+<title>Atividade no GitHub: 1.931 contribuições no último ano, 86 dias com atividade, 9 pull requests; contribuições por mês: jun 44, jul 27, ago 135, set 403, out 639, nov 682</title>
 <style>text{font-family:-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
 <rect x="1" y="1" width="878" height="316" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
-<text x="32" y="64" font-size="34" font-weight="700" fill="#1a7f37">1.929</text>
+<text x="32" y="64" font-size="34" font-weight="700" fill="#1a7f37">1.931</text>
 <text x="147" y="50" font-size="15" font-weight="600" fill="#1f2328">contribuições</text>
 <text x="147" y="67" font-size="13" fill="#59636e">no último ano</text>
 <text x="32" y="130" font-size="34" font-weight="700" fill="#1a7f37">86</text>
 <text x="84" y="116" font-size="15" font-weight="600" fill="#1f2328">dias ativos</text>
 <text x="84" y="133" font-size="13" fill="#59636e">com contribuições</text>
-<text x="32" y="196" font-size="34" font-weight="700" fill="#1a7f37">67</text>
-<text x="84" y="182" font-size="15" font-weight="600" fill="#1f2328">pull requests</text>
-<text x="84" y="199" font-size="13" fill="#59636e">no último ano</text>
+<text x="32" y="196" font-size="34" font-weight="700" fill="#1a7f37">9</text>
+<text x="63" y="182" font-size="15" font-weight="600" fill="#1f2328">pull requests</text>
+<text x="63" y="199" font-size="13" fill="#59636e">no último ano</text>
 <line x1="300" y1="24" x2="300" y2="216" stroke="#d1d9e0"/>
 <text x="336" y="30" font-size="13" font-weight="600" fill="#1f2328">Contribuições por mês</text>
 <line x1="336" y1="194" x2="848" y2="194" stroke="#d1d9e0"/>
@@ -20,17 +20,17 @@
 <rect x="440.1" y="189.1" width="47.8" height="4.9" rx="3" fill="#aceebb"/>
 <text x="464.0" y="183.1" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">27</text>
 <text x="464.0" y="211" font-size="12" fill="#59636e" text-anchor="middle">jul</text>
-<rect x="525.4" y="169.4" width="47.8" height="24.6" rx="3" fill="#aceebb"/>
-<text x="549.3" y="163.4" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">135</text>
+<rect x="525.4" y="169.5" width="47.8" height="24.5" rx="3" fill="#aceebb"/>
+<text x="549.3" y="163.5" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">135</text>
 <text x="549.3" y="211" font-size="12" fill="#59636e" text-anchor="middle">ago</text>
-<rect x="610.8" y="120.5" width="47.8" height="73.5" rx="3" fill="#2da44e"/>
-<text x="634.7" y="114.5" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">403</text>
+<rect x="610.8" y="120.7" width="47.8" height="73.3" rx="3" fill="#2da44e"/>
+<text x="634.7" y="114.7" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">403</text>
 <text x="634.7" y="211" font-size="12" fill="#59636e" text-anchor="middle">set</text>
-<rect x="696.1" y="77.5" width="47.8" height="116.5" rx="3" fill="#2da44e"/>
-<text x="720.0" y="71.5" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">639</text>
+<rect x="696.1" y="77.8" width="47.8" height="116.2" rx="3" fill="#2da44e"/>
+<text x="720.0" y="71.8" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">639</text>
 <text x="720.0" y="211" font-size="12" fill="#59636e" text-anchor="middle">out</text>
 <rect x="781.4" y="70.0" width="47.8" height="124.0" rx="3" fill="#2da44e"/>
-<text x="805.3" y="64.0" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">680</text>
+<text x="805.3" y="64.0" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">682</text>
 <text x="805.3" y="211" font-size="12" fill="#59636e" text-anchor="middle">nov</text>
 <text x="32" y="240" font-size="13" font-weight="600" fill="#1f2328">Linguagens nos repositórios públicos</text>
 <clipPath id="barra"><rect x="32" y="252" width="816" height="10" rx="5"/></clipPath><g clip-path="url(#barra)">
