@@ -81,4 +81,4 @@ Estudo para a vaga de dev júnior<br>
 
 <h2 align="center">Contato</h2>
 
-<p align="center">Aberto a vagas de desenvolvedor full stack júnior, e também de front-end ou back-end.<br>O melhor jeito de falar comigo é pelo <a href="https://www.linkedin.com/in/matheusbitencourt-dev/">LinkedIn</a>.</p>
+<p align="center">Aberto a vagas de desenvolvedor full stack júnior, e também de front-end ou back-end.<br>O melhor jeito de falar comigo é pelo <a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/">LinkedIn</a>.</p>
