@@ -19,10 +19,11 @@ jobs:
       - name: Gerar as imagens de atividade
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LINGUAGENS_TOKEN: ${{ secrets.LINGUAGENS_TOKEN }}
         run: python scripts/atividade.py
       - name: Publicar se mudou
         run: |
-          git add assets/atividade*.svg
+          git add assets/atividade*.svg dados/linguagens_privadas.json
           if git diff --cached --quiet; then
             echo "Nada mudou."
           else

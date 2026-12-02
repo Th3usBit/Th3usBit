@@ -3,10 +3,12 @@
     GITHUB_TOKEN=... python scripts/atividade.py
 
     GITHUB_TOKEN=... python scripts/atividade.py --retrato-privado   (renova dados/linguagens_privadas.json)
+    Com LINGUAGENS_TOKEN no ambiente (segredo do workflow), o retrato é renovado sozinho a cada execução.
 
 Só biblioteca padrão. As linguagens somam os repositórios públicos (lidos a cada execução) e um retrato
 dos privados em dados/linguagens_privadas.json: só bytes por linguagem, sem nome de repositório nem código.
-O workflow diário não lê repositórios privados; o retrato é renovado à mão, com um token que os enxergue.
+O GITHUB_TOKEN do workflow não lê repositórios privados: o retrato é renovado com LINGUAGENS_TOKEN (token só de
+leitura de metadados) ou à mão. Se o token faltar ou vencer, vale o último retrato e a execução segue.
 Demais dados: o calendário de contribuições (o mesmo número que o
 perfil mostra para quem não está logado), os e as linguagens dos repositórios públicos.
 Gera quatro arquivos: computador e celular, cada um em tema claro e escuro.
@@ -38,8 +40,8 @@ MARCACAO = {"CSS", "HTML", "SCSS", "Less"}
 FONTE = '-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif'
 
 
-def api(url, corpo=None):
-    token = os.environ.get("GITHUB_TOKEN", "")
+def api(url, corpo=None, token=None):
+    token = token or os.environ.get("GITHUB_TOKEN", "")
     cab = {"User-Agent": "perfil-atividade", "Accept": "application/vnd.github+json"}
     if token:
         cab["Authorization"] = f"Bearer {token}"
@@ -163,15 +165,17 @@ def svg(d, t, celular):
     return "\n".join(topo + p + ["</svg>"]) + "\n"
 
 
-def retrato_privado():
+def retrato_privado(token=None):
     """Soma os bytes por linguagem dos repositórios privados (exige token que os enxergue)."""
     total = {}
-    for repo in api("https://api.github.com/user/repos?per_page=100&affiliation=owner&visibility=private"):
+    for repo in api("https://api.github.com/user/repos?per_page=100&affiliation=owner&visibility=private", token=token):
         if repo["fork"] or repo["owner"]["login"] != USUARIO:
             continue
-        for ling, n in api(repo["languages_url"]).items():
+        for ling, n in api(repo["languages_url"], token=token).items():
             if ling not in MARCACAO:
                 total[ling] = total.get(ling, 0) + n
+    if not total:
+        raise RuntimeError("o token não enxergou nenhum repositório privado")
     RETRATO.parent.mkdir(exist_ok=True)
     RETRATO.write_text(json.dumps({"atualizado": date.today().isoformat(), "bytes": dict(sorted(total.items()))},
                                   ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -182,6 +186,11 @@ def main():
     import sys
     if "--retrato-privado" in sys.argv:
         retrato_privado()
+    elif os.environ.get("LINGUAGENS_TOKEN"):
+        try:
+            retrato_privado(os.environ["LINGUAGENS_TOKEN"])
+        except Exception as e:  # token vencido ou sem acesso: segue com o último retrato
+            print(f"AVISO: retrato privado não renovado ({type(e).__name__}: {e}); usando o anterior")
     d = coletar()
     ASSETS.mkdir(exist_ok=True)
     for suf, t in TEMAS.items():
