@@ -4,30 +4,33 @@
 
 **Desenvolvedor Full Stack Júnior** · Bauru, SP · presencial, híbrido ou remoto
 
-React · TypeScript · Node.js · Java/Spring Boot · Python
+<p>
+<img src="assets/icones/tec-react.svg" width="40" height="40" alt="React" title="React"> <img src="assets/icones/tec-nextjs.svg" width="40" height="40" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nodejs.svg" width="40" height="40" alt="Node.js" title="Node.js"> <img src="assets/icones/tec-python.svg" width="40" height="40" alt="Python" title="Python"> <img src="assets/icones/tec-java.svg" width="40" height="40" alt="Java" title="Java"> <img src="assets/icones/tec-spring.svg" width="40" height="40" alt="Spring Boot" title="Spring Boot"><br>
+<img src="assets/icones/tec-cpp.svg" width="40" height="40" alt="C++" title="C++"> <img src="assets/icones/tec-rust.svg" width="40" height="40" alt="Rust" title="Rust"> <img src="assets/icones/tec-postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/icones/tec-sqlite.svg" width="40" height="40" alt="SQLite" title="SQLite"> <img src="assets/icones/tec-docker.svg" width="40" height="40" alt="Docker" title="Docker"> <img src="assets/icones/tec-grafana.svg" width="40" height="40" alt="Grafana" title="Grafana"> <img src="assets/icones/tec-prometheus.svg" width="40" height="40" alt="Prometheus" title="Prometheus"> <img src="assets/icones/tec-githubactions.svg" width="40" height="40" alt="GitHub Actions" title="GitHub Actions">
+</p>
 
 *Código testado, automação e IA aplicada.*
 
-[LinkedIn](https://www.linkedin.com/in/matheus-bitencourt-5b2015445/)
+<a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn de Matheus Bitencourt"></a>
 
 </div>
 
-<h2 align="center">Sobre</h2>
+<h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Sobre</h2>
 
 <p align="center">Desenvolvedor Full Stack Júnior que entrega aplicações completas, do front-end ao banco de dados. Tenho 4 projetos publicados, com código aberto e mais de 200 testes automatizados.</p>
 
 <p align="center">
-<b>Front-end:</b> React e Next.js no Fluxo; JavaScript puro, sem framework, no Rumo ao Júnior e no Orbis, com globo 3D em three.js e WebGL.<br>
-<b>Back-end e dados:</b> API em Express e TypeScript com SQLite; coletores em Python que atualizam sites estáticos pelo GitHub Actions, sem servidor.<br>
-<b>Sistemas:</b> no Olho de Deus, serviços em C++20, Rust e Java 21 que se comunicam por Redpanda, com contratos testados nas três linguagens e monitoramento em Prometheus e Grafana.<br>
-<b>Qualidade:</b> testes unitários, testes E2E com Playwright e CI em Ubuntu, Windows e macOS.
+<img src="assets/icones/front.svg" width="20" height="20" align="absmiddle" alt=""> <b>Front-end:</b> React e Next.js no Fluxo; JavaScript puro, sem framework, no Rumo ao Júnior e no Orbis, com globo 3D em three.js e WebGL.<br>
+<img src="assets/icones/back.svg" width="20" height="20" align="absmiddle" alt=""> <b>Back-end e dados:</b> API em Express e TypeScript com SQLite; coletores em Python que atualizam sites estáticos pelo GitHub Actions, sem servidor.<br>
+<img src="assets/icones/sistemas.svg" width="20" height="20" align="absmiddle" alt=""> <b>Sistemas:</b> no Olho de Deus, serviços em C++20, Rust e Java 21 que se comunicam por Redpanda, com contratos testados nas três linguagens e monitoramento em Prometheus e Grafana.<br>
+<img src="assets/icones/qualidade.svg" width="20" height="20" align="absmiddle" alt=""> <b>Qualidade:</b> testes unitários, testes E2E com Playwright e CI em Ubuntu, Windows e macOS.
 </p>
 
 <p align="center">No estágio na MSTech, desenvolvi funcionalidades de ponta a ponta em Java e Angular, com PostgreSQL e RabbitMQ, e automatizei testes com Cypress, Selenium e Playwright, com CI no GitHub Actions. Uso IA no desenvolvimento (Claude Code) e valido cada entrega com testes.</p>
 
 <p align="center">Trago 2 anos de negociação de crédito com metas, que me deram comunicação clara e organização sob pressão. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e concluí 5 bootcamps.</p>
 
-<h2 align="center">Projetos no ar</h2>
+<h2 align="center"><img src="assets/icones/projetos.svg" width="28" height="28" align="absmiddle" alt=""> Projetos no ar</h2>
 
 <p align="center">Todos abrem no navegador, sem instalar nada. O código e os testes estão abertos, e Fluxo, Curva e Orbis rodam os testes no CI do GitHub.</p>
 
@@ -38,7 +41,7 @@ React · TypeScript · Node.js · Java/Spring Boot · Python
 <h3>Fluxo</h3>
 Controle financeiro pessoal<br>
 <sub>Receitas, despesas e saldo em um painel.<br><b>37 testes</b> no front e no back, com CI.</sub><br><br>
-<code>Next.js</code> <code>Express</code> <code>TypeScript</code> <code>SQLite</code><br><br>
+<img src="assets/icones/tec-nextjs.svg" width="28" height="28" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-express.svg" width="28" height="28" alt="Express" title="Express"> <img src="assets/icones/tec-typescript.svg" width="28" height="28" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite"><br><br>
 <a href="https://th3usbit.github.io/fluxo-controle-financeiro/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Fluxo ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/fluxo-controle-financeiro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Fluxo"></picture></a>
 </td>
 <td align="center" width="50%" valign="top">
@@ -46,7 +49,7 @@ Controle financeiro pessoal<br>
 <h3>Curva</h3>
 Tesouro Direto com dados oficiais<br>
 <sub>Títulos, simulador de venda e rendimento.<br><b>66 testes</b> em Python e JS, sem servidor.</sub><br><br>
-<code>Python</code> <code>JavaScript</code> <code>GitHub Actions</code><br><br>
+<img src="assets/icones/tec-python.svg" width="28" height="28" alt="Python" title="Python"> <img src="assets/icones/tec-javascript.svg" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-githubactions.svg" width="28" height="28" alt="GitHub Actions" title="GitHub Actions"><br><br>
 <a href="https://th3usbit.github.io/curva/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver a Curva ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/curva"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código da Curva"></picture></a>
 </td>
 </tr>
@@ -56,7 +59,7 @@ Tesouro Direto com dados oficiais<br>
 <h3>Orbis</h3>
 Calendário econômico em globo 3D<br>
 <sub>Eventos no país onde acontecem, em 3 idiomas.<br>Testado em <b>3 sistemas e 3 navegadores</b>.<br>Exporta os eventos em CSV e ICS.</sub><br><br>
-<code>three.js</code> <code>WebGL</code> <code>JavaScript</code> <code>Python</code><br><br>
+<img src="assets/icones/tec-threejs.svg" width="28" height="28" alt="three.js" title="three.js"> <img src="assets/icones/tec-webgl.svg" width="28" height="28" alt="WebGL" title="WebGL"> <img src="assets/icones/tec-javascript.svg" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-python.svg" width="28" height="28" alt="Python" title="Python"><br><br>
 <a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Orbis ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/orbis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Orbis"></picture></a>
 </td>
 <td align="center" width="50%" valign="top">
@@ -64,13 +67,13 @@ Calendário econômico em globo 3D<br>
 <h3>Rumo ao Júnior</h3>
 Estudo para a prova de dev júnior<br>
 <sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.<br>Abre com um exemplo: semana 4, <b>64% do plano</b>.</sub><br><br>
-<code>JavaScript</code> <code>SM-2</code> <code>Playwright</code><br><br>
+<img src="assets/icones/tec-javascript.svg" width="28" height="28" alt="JavaScript" title="JavaScript"> <code>SM-2</code> <img src="assets/icones/tec-playwright.svg" width="28" height="28" alt="Playwright" title="Playwright"><br><br>
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
 </td>
 </tr>
 </table>
 
-<h2 align="center">Olho de Deus: painel de mercado em tempo real</h2>
+<h2 align="center"><img src="assets/icones/painel.svg" width="28" height="28" align="absmiddle" alt=""> Olho de Deus: painel de mercado em tempo real</h2>
 
 <p align="center">🔒 <b>Projeto privado:</b> o repositório e o código não são públicos.</p>
 
@@ -80,33 +83,33 @@ Estudo para a prova de dev júnior<br>
 <tr>
 <td align="center" width="50%" valign="top">
 <a href="assets/painel/preco.png"><img src="assets/painel/preco.png" width="100%" alt="Preço: variação de preço"></a>
-<h3>Preço</h3>
+<h3><img src="assets/icones/preco.svg" width="22" height="22" align="absmiddle" alt=""> Preço</h3>
 Variação de preço<br>
 <sub><b>24 ativos</b> no mesmo eixo,<br>um ponto a cada 15 minutos.<br>Mostra se o mercado se moveu junto.</sub><br><br>
-<code>C++</code> <code>QuestDB</code> <code>Grafana</code>
+<img src="assets/icones/tec-cpp.svg" width="28" height="28" alt="C++" title="C++"> <img src="assets/icones/tec-questdb.svg" width="28" height="28" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-grafana.svg" width="28" height="28" alt="Grafana" title="Grafana">
 </td>
 <td align="center" width="50%" valign="top">
 <a href="assets/painel/volatilidade.png"><img src="assets/painel/volatilidade.png" width="100%" alt="Volatilidade: comparada com o próprio histórico"></a>
-<h3>Volatilidade</h3>
+<h3><img src="assets/icones/volatilidade.svg" width="22" height="22" align="absmiddle" alt=""> Volatilidade</h3>
 Comparada com o próprio histórico<br>
 <sub>Azul baixa, verde normal,<br>laranja alta e <b>vermelho extrema</b>.<br>Cinza claro: juntando histórico.</sub><br><br>
-<code>Rust</code> <code>QuestDB</code> <code>Grafana</code>
+<img src="assets/icones/tec-rust.svg" width="28" height="28" alt="Rust" title="Rust"> <img src="assets/icones/tec-questdb.svg" width="28" height="28" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-grafana.svg" width="28" height="28" alt="Grafana" title="Grafana">
 </td>
 </tr>
 <tr>
 <td align="center" width="50%" valign="top">
 <a href="assets/painel/livro.png"><img src="assets/painel/livro.png" width="100%" alt="Compradores e vendedores no livro de ofertas de 24 ativos"></a>
-<h3>Livro de ofertas</h3>
+<h3><img src="assets/icones/livro.svg" width="22" height="22" align="absmiddle" alt=""> Livro de ofertas</h3>
 Compradores × vendedores<br>
 <sub>Nas 5 melhores ofertas de cada lado.<br><b>Acima de zero</b>, mais compra;<br>abaixo, mais venda.</sub><br><br>
-<code>C++</code> <code>Rust</code> <code>Grafana</code>
+<img src="assets/icones/tec-cpp.svg" width="28" height="28" alt="C++" title="C++"> <img src="assets/icones/tec-rust.svg" width="28" height="28" alt="Rust" title="Rust"> <img src="assets/icones/tec-grafana.svg" width="28" height="28" alt="Grafana" title="Grafana">
 </td>
 <td align="center" width="50%" valign="top">
 <a href="assets/painel/mensagens.png"><img src="assets/painel/mensagens.png" width="100%" alt="Dados: mensagens e negócios"></a>
-<h3>Dados</h3>
+<h3><img src="assets/icones/dados.svg" width="22" height="22" align="absmiddle" alt=""> Dados</h3>
 Mensagens e negócios<br>
 <sub>O volume recebido da Coinbase<br>ao longo do dia.<br>Linhas tracejadas: <b>reinícios</b>.</sub><br><br>
-<code>C++</code> <code>Prometheus</code> <code>Grafana</code>
+<img src="assets/icones/tec-cpp.svg" width="28" height="28" alt="C++" title="C++"> <img src="assets/icones/tec-prometheus.svg" width="28" height="28" alt="Prometheus" title="Prometheus"> <img src="assets/icones/tec-grafana.svg" width="28" height="28" alt="Grafana" title="Grafana">
 </td>
 </tr>
 </table>
@@ -181,12 +184,12 @@ flowchart TB
 
 <table align="center">
 <tr><th>Parte</th><th>O que usa</th></tr>
-<tr><td>Coleta</td><td>C++20, Boost.Beast, nlohmann/json, librdkafka</td></tr>
-<tr><td>Cálculo e conferência</td><td>Rust, tokio, rdkafka, serde, jiff, reqwest</td></tr>
-<tr><td>Simulação e auditoria</td><td>Java 21, Spring Boot</td></tr>
-<tr><td>Dados</td><td>Redpanda, QuestDB, Postgres, Redis, MongoDB</td></tr>
-<tr><td>Observabilidade</td><td>Grafana, Prometheus, Alertmanager</td></tr>
-<tr><td>Apoio</td><td>Python, Docker, Vault</td></tr>
+<tr><td>Coleta</td><td><img src="assets/icones/tec-cpp.svg" width="24" height="24" alt="C++" title="C++"><br>C++20, Boost.Beast, nlohmann/json, librdkafka</td></tr>
+<tr><td>Cálculo e conferência</td><td><img src="assets/icones/tec-rust.svg" width="24" height="24" alt="Rust" title="Rust"><br>Rust, tokio, rdkafka, serde, jiff, reqwest</td></tr>
+<tr><td>Simulação e auditoria</td><td><img src="assets/icones/tec-java.svg" width="24" height="24" alt="Java" title="Java"> <img src="assets/icones/tec-spring.svg" width="24" height="24" alt="Spring Boot" title="Spring Boot"><br>Java 21, Spring Boot</td></tr>
+<tr><td>Dados</td><td><img src="assets/icones/tec-redpanda.svg" width="24" height="24" alt="Redpanda" title="Redpanda"> <img src="assets/icones/tec-questdb.svg" width="24" height="24" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-postgresql.svg" width="24" height="24" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/icones/tec-redis.svg" width="24" height="24" alt="Redis" title="Redis"> <img src="assets/icones/tec-mongodb.svg" width="24" height="24" alt="MongoDB" title="MongoDB"><br>Redpanda, QuestDB, Postgres, Redis, MongoDB</td></tr>
+<tr><td>Observabilidade</td><td><img src="assets/icones/tec-grafana.svg" width="24" height="24" alt="Grafana" title="Grafana"> <img src="assets/icones/tec-prometheus.svg" width="24" height="24" alt="Prometheus" title="Prometheus"><br>Grafana, Prometheus, Alertmanager</td></tr>
+<tr><td>Apoio</td><td><img src="assets/icones/tec-python.svg" width="24" height="24" alt="Python" title="Python"> <img src="assets/icones/tec-docker.svg" width="24" height="24" alt="Docker" title="Docker"> <img src="assets/icones/tec-vault.svg" width="24" height="24" alt="Vault" title="Vault"><br>Python, Docker, Vault</td></tr>
 </table>
 
 </details>
@@ -194,7 +197,7 @@ flowchart TB
 
 <p align="center"><sub>Projeto de estudo, em simulação.</sub></p>
 
-<h2 align="center">Atividade no GitHub</h2>
+<h2 align="center"><img src="assets/icones/atividade.svg" width="28" height="28" align="absmiddle" alt=""> Atividade no GitHub</h2>
 
 <p align="center">
 <picture>
@@ -205,14 +208,16 @@ flowchart TB
 </picture>
 </p>
 
-<h2 align="center">Estudando agora</h2>
+<h2 align="center"><img src="assets/icones/estudo.svg" width="28" height="28" align="absmiddle" alt=""> Estudando agora</h2>
 
 <p align="center">
-<b>Olho de Deus:</b> pipeline de dados e pesquisa em Python e serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
-<b>AWS:</b> colocar uma aplicação full stack na nuvem com EC2 ou Lambda, S3, RDS e IAM.<br>
-<b>LLM em uma aplicação:</b> usar um modelo de linguagem no back-end, por exemplo para categorizar despesas no Fluxo.
+<img src="assets/icones/olho.svg" width="20" height="20" align="absmiddle" alt=""> <b>Olho de Deus:</b> pipeline de dados e pesquisa em Python e serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
+<img src="assets/icones/nuvem.svg" width="20" height="20" align="absmiddle" alt=""> <b>AWS:</b> colocar uma aplicação full stack na nuvem com EC2 ou Lambda, S3, RDS e IAM.<br>
+<img src="assets/icones/llm.svg" width="20" height="20" align="absmiddle" alt=""> <b>LLM em uma aplicação:</b> usar um modelo de linguagem no back-end, por exemplo para categorizar despesas no Fluxo.
 </p>
 
-<h2 align="center">Contato</h2>
+<h2 align="center"><img src="assets/icones/contato.svg" width="28" height="28" align="absmiddle" alt=""> Contato</h2>
 
-<p align="center">Para conversar, me chame no <a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/">LinkedIn</a>.</p>
+<p align="center">Para conversar, me chame no LinkedIn.</p>
+
+<p align="center"><a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn de Matheus Bitencourt"></a></p>
