@@ -2,7 +2,12 @@
 
     GITHUB_TOKEN=... python scripts/atividade.py
 
-Só biblioteca padrão. Usa apenas dados públicos: o calendário de contribuições (o mesmo número que o
+    GITHUB_TOKEN=... python scripts/atividade.py --retrato-privado   (renova dados/linguagens_privadas.json)
+
+Só biblioteca padrão. As linguagens somam os repositórios públicos (lidos a cada execução) e um retrato
+dos privados em dados/linguagens_privadas.json: só bytes por linguagem, sem nome de repositório nem código.
+O workflow diário não lê repositórios privados; o retrato é renovado à mão, com um token que os enxergue.
+Demais dados: o calendário de contribuições (o mesmo número que o
 perfil mostra para quem não está logado), os e as linguagens dos repositórios públicos.
 Gera quatro arquivos: computador e celular, cada um em tema claro e escuro.
 """
@@ -16,10 +21,12 @@ from pathlib import Path
 USUARIO = "Th3usBit"
 RAIZ = Path(__file__).resolve().parent.parent
 ASSETS = RAIZ / "assets"
+RETRATO = RAIZ / "dados" / "linguagens_privadas.json"
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 # cores das linguagens iguais às do próprio GitHub (linguist)
 COR_LING = {"JavaScript": "#f1e05a", "TypeScript": "#3178c6", "Python": "#3572A5", "CSS": "#663399",
-            "HTML": "#e34c26", "Shell": "#89e051", "Batchfile": "#C1F12E"}
+            "HTML": "#e34c26", "Shell": "#89e051", "Batchfile": "#C1F12E", "Rust": "#dea584", "Java": "#b07219",
+            "C++": "#f34b7d", "Jupyter Notebook": "#DA5B0B", "PowerShell": "#012456", "PLpgSQL": "#336790"}
 TEMAS = {
     "": dict(bg="#f6f8fa", borda="#d1d9e0", num="#1a7f37", txt="#1f2328", mudo="#59636e",
              barra="#2da44e", barra_fraca="#aceebb", grade="#d1d9e0"),
@@ -54,6 +61,9 @@ def coletar():
         por_mes[d["date"][:7]] = por_mes.get(d["date"][:7], 0) + d["contributionCount"]
     ultimos = list(por_mes.items())[-6:]
     langs = {}
+    if RETRATO.exists():
+        for ling, n in json.loads(RETRATO.read_text(encoding="utf-8"))["bytes"].items():
+            langs[ling] = langs.get(ling, 0) + n
     for repo in api(f"https://api.github.com/users/{USUARIO}/repos?per_page=100&type=owner"):
         if repo["fork"] or repo["private"] or repo["name"] == USUARIO:
             continue
@@ -62,14 +72,15 @@ def coletar():
                 continue
             langs[ling] = langs.get(ling, 0) + n
     total_b = sum(langs.values()) or 1
-    top = [(l, n) for l, n in sorted(langs.items(), key=lambda x: -x[1]) if n / total_b >= 0.005][:5]
+    top = [(l, n) for l, n in sorted(langs.items(), key=lambda x: -x[1]) if n / total_b >= 0.005][:7]
     return {
         "total": cc["contributionCalendar"]["totalContributions"],
         "dias_ativos": sum(1 for d in dias if d["contributionCount"] > 0),
         "ult30": sum(d["contributionCount"] for d in dias[-30:]),
         "meses": [(MESES[int(m[5:7]) - 1], v) for m, v in ultimos],
         "mes_atual": ultimos[-1][0] == date.today().strftime("%Y-%m"),
-        "langs": [(l, n / total_b) for l, n in top],
+        "langs": [(l, n / total_b) for l, n in top] + ([("Outras", 1 - sum(n for _, n in top) / total_b)]
+                                                      if 1 - sum(n for _, n in top) / total_b >= 0.005 else []),
         "atualizado": datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y"),
     }
 
@@ -125,7 +136,7 @@ def svg(d, t, celular):
             add(f'<text x="{x + larg / 2:.1f}" y="{base + 30}" font-size="10" fill="{t["mudo"]}" text-anchor="middle">(até agora)</text>')
     # linguagens
     ly = base + 46
-    add(f'<text x="{24 if celular else 32}" y="{ly}" font-size="13" font-weight="600" fill="{t["txt"]}">Linguagens de programação nos repositórios públicos</text>')
+    add(f'<text x="{24 if celular else 32}" y="{ly}" font-size="13" font-weight="600" fill="{t["txt"]}">Linguagens de programação nos meus repositórios</text>')
     bx, bw, by = (24 if celular else 32), W - (48 if celular else 64), ly + 12
     add(f'<clipPath id="barra"><rect x="{bx}" y="{by}" width="{bw}" height="10" rx="5"/></clipPath><g clip-path="url(#barra)">')
     x = bx
@@ -145,14 +156,32 @@ def svg(d, t, celular):
         lx += w_rot + 14
     H = lyy + 34
     add(f'<text x="{W - (24 if celular else 32)}" y="{H - 12}" font-size="11" fill="{t["mudo"]}" text-anchor="end">'
-        f'Atualizado em {d["atualizado"]} · dados públicos da API do GitHub</text>')
+        f'Atualizado em {d["atualizado"]} · dados da API do GitHub</text>')
     topo = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{alt}">',
             f"<title>{alt}</title>", f"<style>text{{font-family:{FONTE}}}</style>",
             f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="8" fill="{t["bg"]}" stroke="{t["borda"]}" stroke-width="1.5"/>']
     return "\n".join(topo + p + ["</svg>"]) + "\n"
 
 
+def retrato_privado():
+    """Soma os bytes por linguagem dos repositórios privados (exige token que os enxergue)."""
+    total = {}
+    for repo in api("https://api.github.com/user/repos?per_page=100&affiliation=owner&visibility=private"):
+        if repo["fork"] or repo["owner"]["login"] != USUARIO:
+            continue
+        for ling, n in api(repo["languages_url"]).items():
+            if ling not in MARCACAO:
+                total[ling] = total.get(ling, 0) + n
+    RETRATO.parent.mkdir(exist_ok=True)
+    RETRATO.write_text(json.dumps({"atualizado": date.today().isoformat(), "bytes": dict(sorted(total.items()))},
+                                  ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("retrato privado:", RETRATO, total)
+
+
 def main():
+    import sys
+    if "--retrato-privado" in sys.argv:
+        retrato_privado()
     d = coletar()
     ASSETS.mkdir(exist_ok=True)
     for suf, t in TEMAS.items():
