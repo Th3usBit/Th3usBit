@@ -102,24 +102,63 @@ Mensagens e negócios<br>
 </table>
 
 <details>
-<summary>Como o dado chega até a tela</summary>
+<summary><b>Como o dado chega até a tela</b></summary>
 
 ```mermaid
-flowchart LR
-  CB[Coinbase] -->|WebSocket| CPP[Coleta em C++]
-  CB -->|API REST| HI[Conferência em Rust]
-  CPP --> RP[Redpanda]
-  CPP --> QDB[(QuestDB)]
+flowchart TB
+  subgraph F["Fontes"]
+    direction LR
+    CBW["Coinbase · WebSocket<br>negócios, ticker, livro, status"]
+    CBR["Coinbase REST · Binance<br>CoinGecko · Deribit"]
+  end
+  subgraph C["Coleta"]
+    direction LR
+    GW["md-gateway · C++20"]
+    HI["historian · Rust"]
+  end
+  RP{{"Redpanda · protocolo Kafka · 13 tópicos"}}
+  subgraph P["Processamento"]
+    direction LR
+    EN["strategy-engine · Rust"]
+    OMS["OMS · Java 21"]
+  end
+  subgraph A["Armazenamento"]
+    direction LR
+    QDB[("QuestDB")]
+    PG[("Postgres")]
+    PR[("Prometheus")]
+  end
+  GF["Grafana"]
+
+  CBW --> GW
+  CBR --> HI
+  GW --> RP
+  RP <--> EN
+  RP <--> OMS
+  GW --> QDB
   HI --> QDB
-  RP --> RS[Cálculo em Rust]
-  RS --> QDB
-  RS --> RP
-  RP --> JV[Simulação em Java]
-  JV --> PG[(Postgres)]
-  QDB --> GF[Grafana]
+  EN --> QDB
+  OMS --> PG
+  C -.->|"/metrics"| PR
+  P -.->|"/metrics"| PR
+  QDB --> GF
   PG --> GF
-  PR[Prometheus] --> GF
+  PR --> GF
 ```
+
+1. **Coleta (C++20):** o `md-gateway` abre o WebSocket da Coinbase com Boost.Beast e lê o JSON com nlohmann/json. Monta as velas de 1 minuto, mantém o livro de ofertas e publica 6 tópicos no Redpanda com librdkafka. Também grava negócios, ticker, livro e velas direto no QuestDB.
+2. **Conferência (Rust):** o `historian` busca as velas oficiais na API REST da Coinbase com reqwest, compara com as montadas ao vivo e guarda dados externos (Binance, CoinGecko, Deribit).
+3. **Cálculo (Rust + tokio):** o `strategy-engine` lê os tópicos com rdkafka, calcula tendência, volatilidade, spread e custo a cada minuto e grava o resultado na tabela `market_context`.
+4. **Simulação (Java 21 + Spring Boot):** o `OMS` recebe as intenções de ordem, simula a execução com os negócios e o livro reais e registra tudo no Postgres.
+5. **Saúde:** cada serviço expõe `/metrics`; o Prometheus coleta e o Alertmanager avisa no Telegram.
+6. **Tela:** o Grafana lê o QuestDB (pela porta compatível com Postgres), o Postgres e o Prometheus.
+
+| Quadrado | De onde vem | Quem grava |
+|---|---|---|
+| Preço | QuestDB, tabela `candles` (vela de 1 min) | md-gateway (C++) |
+| Volatilidade | QuestDB, `market_context.vol_regime` | strategy-engine (Rust) |
+| Livro de ofertas | QuestDB, `market_context.obi_5` | md-gateway calcula, strategy-engine grava |
+| Dados | Prometheus, `md_messages_total` | md-gateway (C++) |
 
 | Parte | O que usa |
 |---|---|
