@@ -73,7 +73,7 @@ Estudo para a prova de dev júnior<br>
 </tr>
 </table>
 
- Olho de Deus: painel de mercado em tempo real</h2>
+<h2 align="center">Olho de Deus: painel de mercado em tempo real</h2>
 
 <p align="center">🔒 <b>Projeto privado:</b> o repositório e o código não são públicos.</p>
 
