@@ -26,6 +26,8 @@ TEMAS = {
     "-escuro": dict(bg="#151b23", borda="#3d444d", num="#3fb950", txt="#f0f6fc", mudo="#9198a1",
                     barra="#2ea043", barra_fraca="#0e4429", grade="#3d444d"),
 }
+# marcação e estilo não entram na barra de linguagens
+MARCACAO = {"CSS", "HTML", "SCSS", "Less"}
 FONTE = '-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif'
 
 
@@ -56,14 +58,17 @@ def coletar():
         if repo["fork"] or repo["private"] or repo["name"] == USUARIO:
             continue
         for ling, n in api(repo["languages_url"]).items():
+            if ling in MARCACAO:
+                continue
             langs[ling] = langs.get(ling, 0) + n
     total_b = sum(langs.values()) or 1
-    top = sorted(langs.items(), key=lambda x: -x[1])[:5]
+    top = [(l, n) for l, n in sorted(langs.items(), key=lambda x: -x[1]) if n / total_b >= 0.005][:5]
     return {
         "total": cc["contributionCalendar"]["totalContributions"],
         "dias_ativos": sum(1 for d in dias if d["contributionCount"] > 0),
         "ult30": sum(d["contributionCount"] for d in dias[-30:]),
         "meses": [(MESES[int(m[5:7]) - 1], v) for m, v in ultimos],
+        "mes_atual": ultimos[-1][0] == date.today().strftime("%Y-%m"),
         "langs": [(l, n / total_b) for l, n in top],
         "atualizado": datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y"),
     }
@@ -76,7 +81,8 @@ def fmt(n):
 def svg(d, t, celular):
     W = 420 if celular else 880
     alt = (f"Atividade no GitHub: {fmt(d['total'])} contribuições no último ano, {d['dias_ativos']} dias com atividade, "
-           f"{fmt(d['ult30'])} nos últimos 30 dias; contribuições por mês: " + ", ".join(f"{m} {v}" for m, v in d["meses"]))
+           f"{fmt(d['ult30'])} nos últimos 30 dias; contribuições por mês: " + ", ".join(f"{m} {v}" for m, v in d["meses"])
+           + (" (o último mês está em andamento)" if d.get("mes_atual") else ""))
     p = []
     add = p.append
     # números
@@ -109,13 +115,17 @@ def svg(d, t, celular):
     for i, (m, v) in enumerate(d["meses"]):
         h = max(2, (gh - 26) * v / vmax)
         x = gx + passo * i + (passo - larg) / 2
-        cor = t["barra"] if i == n - 1 or v >= vmax * 0.5 else t["barra_fraca"]
-        add(f'<rect x="{x:.1f}" y="{base - h:.1f}" width="{larg:.1f}" height="{h:.1f}" rx="3" fill="{cor}"/>')
+        forte = i == n - 1 or v >= vmax * 0.5
+        cor = t["barra"] if forte else t["barra_fraca"]
+        contorno = "" if forte else f' stroke="{t["barra"]}" stroke-width="1.5"'
+        add(f'<rect x="{x:.1f}" y="{base - h:.1f}" width="{larg:.1f}" height="{h:.1f}" rx="3" fill="{cor}"{contorno}/>')
         add(f'<text x="{x + larg / 2:.1f}" y="{base - h - 6:.1f}" font-size="12" font-weight="600" fill="{t["txt"]}" text-anchor="middle">{v}</text>')
         add(f'<text x="{x + larg / 2:.1f}" y="{base + 17}" font-size="12" fill="{t["mudo"]}" text-anchor="middle">{m}</text>')
+        if i == n - 1 and d.get("mes_atual"):
+            add(f'<text x="{x + larg / 2:.1f}" y="{base + 30}" font-size="10" fill="{t["mudo"]}" text-anchor="middle">(até agora)</text>')
     # linguagens
     ly = base + 46
-    add(f'<text x="{24 if celular else 32}" y="{ly}" font-size="13" font-weight="600" fill="{t["txt"]}">Linguagens nos repositórios públicos</text>')
+    add(f'<text x="{24 if celular else 32}" y="{ly}" font-size="13" font-weight="600" fill="{t["txt"]}">Linguagens de programação nos repositórios públicos</text>')
     bx, bw, by = (24 if celular else 32), W - (48 if celular else 64), ly + 12
     add(f'<clipPath id="barra"><rect x="{bx}" y="{by}" width="{bw}" height="10" rx="5"/></clipPath><g clip-path="url(#barra)">')
     x = bx
