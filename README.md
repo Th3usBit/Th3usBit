@@ -2,7 +2,7 @@
 
 # Matheus Bitencourt
 
-**Desenvolvedor Full Stack Júnior** · Bauru, SP · presencial, híbrido ou remoto
+**Desenvolvedor Full Stack Júnior** · Bauru, SP
 
 <p>
 <img src="assets/icones/tec-nome-react.svg" width="88" height="72" alt="React" title="React"> <img src="assets/icones/tec-nome-nextjs.svg" width="88" height="72" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-nome-typescript.svg" width="88" height="72" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-nome-nodejs.svg" width="88" height="72" alt="Node.js" title="Node.js"> <img src="assets/icones/tec-nome-python.svg" width="88" height="72" alt="Python" title="Python"> <img src="assets/icones/tec-nome-java.svg" width="88" height="72" alt="Java" title="Java"> <img src="assets/icones/tec-nome-cpp.svg" width="88" height="72" alt="C++" title="C++"> <img src="assets/icones/tec-nome-rust.svg" width="88" height="72" alt="Rust" title="Rust">
