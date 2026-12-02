@@ -115,8 +115,7 @@ Mensagens e negócios<br>
 </table>
 
 <div align="center">
-<details>
-<summary><b>Como o dado chega até a tela</b></summary>
+<h3 align="center">Como o dado chega até a tela</h3>
 
 <p align="center"><img src="assets/fluxo.svg" width="100%" alt="Fluxo do dado: a Coinbase envia por WebSocket ao md-gateway em C++20; o historian em Rust consulta a API REST da Coinbase, Binance, CoinGecko e Deribit. O md-gateway publica no Redpanda, de onde o strategy-engine em Rust e o OMS em Java leem e respondem. Os dados de mercado vão para o QuestDB, as ordens para o Postgres e as métricas para o Prometheus. O Grafana lê os três."></p>
 
@@ -152,7 +151,6 @@ Mensagens e negócios<br>
 <tr><td>Apoio</td><td><img src="assets/icones/tec-python.svg" width="24" height="24" alt="Python" title="Python"> <img src="assets/icones/tec-docker.svg" width="24" height="24" alt="Docker" title="Docker"> <img src="assets/icones/tec-vault.svg" width="24" height="24" alt="Vault" title="Vault"><br>Python, Docker, Vault</td></tr>
 </table>
 
-</details>
 </div>
 
 <p align="center"><sub>Projeto de estudo, em simulação.</sub></p>
