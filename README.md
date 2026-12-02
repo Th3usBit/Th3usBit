@@ -61,7 +61,7 @@ Estudo para a prova de dev júnior<br>
 
 <h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Sobre</h2>
 
-<p align="center">Entrego aplicações completas, do front-end ao banco de dados, com mais de 200 testes automatizados.<br>Uso IA (Claude Code) e valido cada entrega com testes.</p>
+<p align="center">Entrego aplicações completas, do front-end ao banco de dados.<br>Uso IA (Claude Code) e valido cada entrega com testes.</p>
 
 <p align="center">Trago 2 anos de negociação de crédito com metas. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e concluí 5 bootcamps.</p>
 
