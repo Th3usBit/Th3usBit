@@ -118,47 +118,7 @@ Mensagens e negócios<br>
 <details>
 <summary><b>Como o dado chega até a tela</b></summary>
 
-```mermaid
-flowchart TB
-  subgraph F["Fontes"]
-    direction LR
-    CBW["Coinbase · WebSocket<br>negócios, ticker, livro, status"]
-    CBR["Coinbase REST · Binance<br>CoinGecko · Deribit"]
-  end
-  subgraph C["Coleta"]
-    direction LR
-    GW["md-gateway · C++20"]
-    HI["historian · Rust"]
-  end
-  RP{{"Redpanda · protocolo Kafka · 13 tópicos"}}
-  subgraph P["Processamento"]
-    direction LR
-    EN["strategy-engine · Rust"]
-    OMS["OMS · Java 21"]
-  end
-  subgraph A["Armazenamento"]
-    direction LR
-    QDB[("QuestDB")]
-    PG[("Postgres")]
-    PR[("Prometheus")]
-  end
-  GF["Grafana"]
-
-  CBW --> GW
-  CBR --> HI
-  GW --> RP
-  RP <--> EN
-  RP <--> OMS
-  GW --> QDB
-  HI --> QDB
-  EN --> QDB
-  OMS --> PG
-  C -.->|"/metrics"| PR
-  P -.->|"/metrics"| PR
-  QDB --> GF
-  PG --> GF
-  PR --> GF
-```
+<p align="center"><img src="assets/fluxo.svg" width="100%" alt="Fluxo do dado: a Coinbase envia por WebSocket ao md-gateway em C++20; o historian em Rust consulta a API REST da Coinbase, Binance, CoinGecko e Deribit. O md-gateway publica no Redpanda, de onde o strategy-engine em Rust e o OMS em Java leem e respondem. Os dados de mercado vão para o QuestDB, as ordens para o Postgres e as métricas para o Prometheus. O Grafana lê os três."></p>
 
 <p align="center">1. <b>Coleta (C++20):</b> o <code>md-gateway</code> abre o WebSocket da Coinbase com Boost.Beast e lê o JSON com nlohmann/json. Monta as velas de 1 minuto, mantém o livro de ofertas e publica 6 tópicos no Redpanda com librdkafka. Também grava negócios, ticker, livro e velas direto no QuestDB.</p>
 
