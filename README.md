@@ -1,4 +1,14 @@
+<div align="center">
 
+# Matheus Bitencourt
+
+**Desenvolvedor Full Stack Júnior** · Bauru, SP · presencial, híbrido ou remoto
+
+React · TypeScript · Node.js · Java/Spring Boot · Python
+
+*Código testado, automação e IA aplicada.*
+
+[LinkedIn](https://www.linkedin.com/in/matheus-bitencourt-5b2015445/)
 
 </div>
 
@@ -60,7 +70,7 @@ Estudo para a vaga de dev júnior<br>
 </tr>
 </table>
 
-<h2 align="center">Painel de mercado em tempo real</h2>
+<h2 align="center">Olho de Deus: painel de mercado em tempo real</h2>
 
 <p align="center">🔒 <b>Projeto privado:</b> o repositório e o código não são públicos.</p>
 
@@ -187,7 +197,7 @@ flowchart TB
 <h2 align="center">Estudando agora</h2>
 
 <p align="center">
-<b>Olho de Deus:</b> construindo o pipeline de dados e machine learning em Python e os serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
+<b>Olho de Deus:</b> construindo o pipeline de dados e pesquisa em Python e os serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
 <b>AWS:</b> colocar uma aplicação full stack na nuvem, com EC2 ou Lambda, S3, RDS e IAM.<br>
 <b>LLM dentro de um app:</b> chamar um modelo de linguagem pelo back-end de um projeto meu, por exemplo para categorizar despesas no Fluxo.
 </p>
