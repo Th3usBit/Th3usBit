@@ -64,14 +64,45 @@ Estudo para a vaga de dev júnior<br>
 
 <p align="center">🔒 <b>Projeto privado:</b> o repositório e o código não são públicos.</p>
 
-Um projeto que acompanha 24 criptoativos da Coinbase em ambiente de simulação e mostra tudo no Grafana.
+<p align="center">Acompanha 24 criptoativos da Coinbase em ambiente de simulação. Clique em uma imagem para ampliar.</p>
 
+<table align="center">
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="assets/painel/preco.png"><img src="assets/painel/preco.png" width="100%" alt="Preço: variação de preço"></a>
+<h3>Preço</h3>
+Variação de preço<br>
+<sub><b>24 ativos</b> no mesmo eixo,<br>um ponto a cada 15 minutos.<br>Mostra se o mercado se moveu junto.</sub><br><br>
+<code>C++</code> <code>QuestDB</code> <code>Grafana</code>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="assets/painel/volatilidade.png"><img src="assets/painel/volatilidade.png" width="100%" alt="Volatilidade: comparada com o próprio histórico"></a>
+<h3>Volatilidade</h3>
+Comparada com o próprio histórico<br>
+<sub>Azul baixa, verde normal,<br>laranja alta e <b>vermelho extrema</b>.<br>Cinza claro: juntando histórico.</sub><br><br>
+<code>Rust</code> <code>QuestDB</code> <code>Grafana</code>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
+<a href="assets/painel/livro.png"><img src="assets/painel/livro.png" width="100%" alt="Compradores e vendedores no livro de ofertas de 24 ativos"></a>
+<h3>Livro de ofertas</h3>
+Compradores × vendedores<br>
+<sub>Nas 5 melhores ofertas de cada lado.<br><b>Acima de zero</b>, mais compra;<br>abaixo, mais venda.</sub><br><br>
+<code>C++</code> <code>Rust</code> <code>Grafana</code>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="assets/painel/mensagens.png"><img src="assets/painel/mensagens.png" width="100%" alt="Dados: mensagens e negócios"></a>
+<h3>Dados</h3>
+Mensagens e negócios<br>
+<sub>O volume recebido da Coinbase<br>ao longo do dia.<br>Linhas tracejadas: <b>reinícios</b>.</sub><br><br>
+<code>C++</code> <code>Prometheus</code> <code>Grafana</code>
+</td>
+</tr>
+</table>
 
-![Variação de preço de 24 ativos ao longo de um dia](assets/painel/preco.png)
-
-Todos os ativos partem do mesmo zero. Dá para ver se o mercado se moveu junto ou se foi um ativo só.
-
-### Como o dado chega até a tela
+<details>
+<summary>Como o dado chega até a tela</summary>
 
 ```mermaid
 flowchart LR
@@ -90,40 +121,6 @@ flowchart LR
   PR[Prometheus] --> GF
 ```
 
-### O que dá para ver
-
-#### Tendência por ativo
-
-Roxo é alta, amarelo é baixa e cinza escuro é lateral. Cinza claro é o sistema ainda juntando histórico, e espaço vazio é falta de dado.
-
-![Faixas de tendência por ativo](assets/painel/tendencia.png)
-
-#### Volatilidade por ativo
-
-Cada ativo é comparado com o próprio histórico: azul é baixa, verde normal, laranja alta e vermelho extrema.
-
-![Faixas de volatilidade por ativo](assets/painel/volatilidade.png)
-
-#### Volume de dados recebido
-
-Mensagens e negócios por segundo ao longo do dia. As linhas tracejadas marcam reinícios de serviço.
-
-![Mensagens e negócios por segundo](assets/painel/mensagens.png)
-
-#### Atraso entre a corretora e o sistema
-
-A linha amarela, a mediana dos ativos, fica perto de 100 ms. A verde mostra o pior ativo, com picos pontuais.
-
-![Atraso do feed em escala logarítmica](assets/painel/atraso.png)
-
-#### Situação do sistema
-
-Um retrato de um momento: alertas, serviços, idade da última mensagem e conferência das velas com a Coinbase.
-
-![Indicadores de situação do sistema](assets/painel/situacao.png)
-
-### Tecnologias
-
 | Parte | O que usa |
 |---|---|
 | Coleta | C++20, Boost.Beast, nlohmann/json, librdkafka |
@@ -133,9 +130,9 @@ Um retrato de um momento: alertas, serviços, idade da última mensagem e confer
 | Observabilidade | Grafana, Prometheus, Alertmanager |
 | Apoio | Python, Docker, Vault |
 
----
+</details>
 
-Projeto de estudo, em simulação. Não é recomendação de investimento.
+<p align="center"><sub>Projeto de estudo, em simulação. Não é recomendação de investimento.</sub></p>
 
 <h2 align="center">Atividade no GitHub</h2>
 
