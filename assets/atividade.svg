@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" width="880" height="338" role="img" aria-label="Atividade no GitHub: 2.146 contribuições no último ano, 90 dias com atividade, 896 nos últimos 30 dias; contribuições por mês: jul 27, ago 135, set 403, out 639, nov 845, dez 52 (o último mês está em andamento)">
-<title>Atividade no GitHub: 2.146 contribuições no último ano, 90 dias com atividade, 896 nos últimos 30 dias; contribuições por mês: jul 27, ago 135, set 403, out 639, nov 845, dez 52 (o último mês está em andamento)</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 338" width="880" height="338" role="img" aria-label="Atividade no GitHub: 2.166 contribuições no último ano, 90 dias com atividade, 916 nos últimos 30 dias; contribuições por mês: jul 27, ago 135, set 403, out 639, nov 845, dez 72 (o último mês está em andamento)">
+<title>Atividade no GitHub: 2.166 contribuições no último ano, 90 dias com atividade, 916 nos últimos 30 dias; contribuições por mês: jul 27, ago 135, set 403, out 639, nov 845, dez 72 (o último mês está em andamento)</title>
 <style>text{font-family:-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
 <rect x="1" y="1" width="878" height="336" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
-<text x="32" y="64" font-size="34" font-weight="700" fill="#1a7f37">2.146</text>
+<text x="32" y="64" font-size="34" font-weight="700" fill="#1a7f37">2.166</text>
 <text x="147" y="50" font-size="15" font-weight="600" fill="#1f2328">contribuições</text>
 <text x="147" y="67" font-size="13" fill="#59636e">no último ano</text>
 <text x="32" y="130" font-size="34" font-weight="700" fill="#1a7f37">90</text>
 <text x="84" y="116" font-size="15" font-weight="600" fill="#1f2328">dias ativos</text>
 <text x="84" y="133" font-size="13" fill="#59636e">com contribuições</text>
-<text x="32" y="196" font-size="34" font-weight="700" fill="#1a7f37">896</text>
+<text x="32" y="196" font-size="34" font-weight="700" fill="#1a7f37">916</text>
 <text x="105" y="182" font-size="15" font-weight="600" fill="#1f2328">nos últimos</text>
 <text x="105" y="199" font-size="13" fill="#59636e">30 dias</text>
 <line x1="300" y1="24" x2="300" y2="216" stroke="#d1d9e0"/>
@@ -29,20 +29,20 @@
 <rect x="696.1" y="70.0" width="47.8" height="124.0" rx="3" fill="#2da44e"/>
 <text x="720.0" y="64.0" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">845</text>
 <text x="720.0" y="211" font-size="12" fill="#59636e" text-anchor="middle">nov</text>
-<rect x="781.4" y="186.4" width="47.8" height="7.6" rx="3" fill="#2da44e"/>
-<text x="805.3" y="180.4" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">52</text>
+<rect x="781.4" y="183.4" width="47.8" height="10.6" rx="3" fill="#2da44e"/>
+<text x="805.3" y="177.4" font-size="12" font-weight="600" fill="#1f2328" text-anchor="middle">72</text>
 <text x="805.3" y="211" font-size="12" fill="#59636e" text-anchor="middle">dez</text>
 <text x="805.3" y="224" font-size="10" fill="#59636e" text-anchor="middle">(até agora)</text>
 <text x="32" y="240" font-size="13" font-weight="600" fill="#1f2328">Linguagens de programação nos meus repositórios</text>
 <clipPath id="barra"><rect x="32" y="252" width="816" height="10" rx="5"/></clipPath><g clip-path="url(#barra)">
-<rect x="32.0" y="252" width="581.4" height="10" fill="#3572A5"/>
-<rect x="612.9" y="252" width="58.9" height="10" fill="#DA5B0B"/>
+<rect x="32.0" y="252" width="581.5" height="10" fill="#3572A5"/>
+<rect x="613.0" y="252" width="58.8" height="10" fill="#DA5B0B"/>
 <rect x="671.3" y="252" width="46.5" height="10" fill="#f1e05a"/>
-<rect x="717.3" y="252" width="31.2" height="10" fill="#3178c6"/>
-<rect x="747.9" y="252" width="29.0" height="10" fill="#dea584"/>
-<rect x="776.4" y="252" width="28.6" height="10" fill="#b07219"/>
+<rect x="717.3" y="252" width="31.1" height="10" fill="#3178c6"/>
+<rect x="747.9" y="252" width="28.9" height="10" fill="#dea584"/>
+<rect x="776.4" y="252" width="28.5" height="10" fill="#b07219"/>
 <rect x="804.4" y="252" width="13.8" height="10" fill="#f34b7d"/>
-<rect x="817.8" y="252" width="30.7" height="10" fill="#59636e"/>
+<rect x="817.7" y="252" width="30.8" height="10" fill="#59636e"/>
 </g>
 <circle cx="37" cy="280" r="5" fill="#3572A5"/>
 <text x="47" y="284" font-size="12" fill="#59636e">Python 71%</text>
