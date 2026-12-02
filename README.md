@@ -5,8 +5,8 @@
 **Desenvolvedor Full Stack Júnior** · Bauru, SP · presencial, híbrido ou remoto
 
 <p>
-<img src="assets/icones/tec-react.svg" width="40" height="40" alt="React" title="React"> <img src="assets/icones/tec-nextjs.svg" width="40" height="40" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-typescript.svg" width="40" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-javascript.svg" width="40" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nodejs.svg" width="40" height="40" alt="Node.js" title="Node.js"> <img src="assets/icones/tec-python.svg" width="40" height="40" alt="Python" title="Python"> <img src="assets/icones/tec-java.svg" width="40" height="40" alt="Java" title="Java"> <img src="assets/icones/tec-spring.svg" width="40" height="40" alt="Spring Boot" title="Spring Boot"><br>
-<img src="assets/icones/tec-cpp.svg" width="40" height="40" alt="C++" title="C++"> <img src="assets/icones/tec-rust.svg" width="40" height="40" alt="Rust" title="Rust"> <img src="assets/icones/tec-postgresql.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/icones/tec-sqlite.svg" width="40" height="40" alt="SQLite" title="SQLite"> <img src="assets/icones/tec-docker.svg" width="40" height="40" alt="Docker" title="Docker"> <img src="assets/icones/tec-grafana.svg" width="40" height="40" alt="Grafana" title="Grafana"> <img src="assets/icones/tec-prometheus.svg" width="40" height="40" alt="Prometheus" title="Prometheus"> <img src="assets/icones/tec-githubactions.svg" width="40" height="40" alt="GitHub Actions" title="GitHub Actions">
+<img src="assets/icones/tec-nome-react.svg" width="88" height="72" alt="React" title="React"> <img src="assets/icones/tec-nome-nextjs.svg" width="88" height="72" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-nome-typescript.svg" width="88" height="72" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-nome-javascript.svg" width="88" height="72" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nome-nodejs.svg" width="88" height="72" alt="Node.js" title="Node.js"> <img src="assets/icones/tec-nome-python.svg" width="88" height="72" alt="Python" title="Python"> <img src="assets/icones/tec-nome-java.svg" width="88" height="72" alt="Java" title="Java"> <img src="assets/icones/tec-nome-spring.svg" width="88" height="72" alt="Spring Boot" title="Spring Boot"><br>
+<img src="assets/icones/tec-nome-cpp.svg" width="88" height="72" alt="C++" title="C++"> <img src="assets/icones/tec-nome-rust.svg" width="88" height="72" alt="Rust" title="Rust"> <img src="assets/icones/tec-nome-postgresql.svg" width="88" height="72" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/icones/tec-nome-sqlite.svg" width="88" height="72" alt="SQLite" title="SQLite"> <img src="assets/icones/tec-nome-docker.svg" width="88" height="72" alt="Docker" title="Docker"> <img src="assets/icones/tec-nome-grafana.svg" width="88" height="72" alt="Grafana" title="Grafana"> <img src="assets/icones/tec-nome-prometheus.svg" width="88" height="72" alt="Prometheus" title="Prometheus"> <img src="assets/icones/tec-nome-githubactions.svg" width="88" height="72" alt="GitHub Actions" title="GitHub Actions">
 </p>
 
 *Código testado, automação e IA aplicada.*
@@ -41,7 +41,7 @@
 <h3>Fluxo</h3>
 Controle financeiro pessoal<br>
 <sub>Receitas, despesas e saldo em um painel.<br><b>37 testes</b> no front e no back, com CI.</sub><br><br>
-<img src="assets/icones/tec-nextjs.svg" width="28" height="28" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-express.svg" width="28" height="28" alt="Express" title="Express"> <img src="assets/icones/tec-typescript.svg" width="28" height="28" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite"><br><br>
+<img src="assets/icones/tec-nome-nextjs.svg" width="76" height="62" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-nome-express.svg" width="76" height="62" alt="Express" title="Express"> <img src="assets/icones/tec-nome-typescript.svg" width="76" height="62" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-nome-sqlite.svg" width="76" height="62" alt="SQLite" title="SQLite"><br><br>
 <a href="https://th3usbit.github.io/fluxo-controle-financeiro/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Fluxo ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/fluxo-controle-financeiro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Fluxo"></picture></a>
 </td>
 <td align="center" width="50%" valign="top">
@@ -49,7 +49,7 @@ Controle financeiro pessoal<br>
 <h3>Curva</h3>
 Tesouro Direto com dados oficiais<br>
 <sub>Títulos, simulador de venda e rendimento.<br><b>66 testes</b> em Python e JS, sem servidor.</sub><br><br>
-<img src="assets/icones/tec-python.svg" width="28" height="28" alt="Python" title="Python"> <img src="assets/icones/tec-javascript.svg" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-githubactions.svg" width="28" height="28" alt="GitHub Actions" title="GitHub Actions"><br><br>
+<img src="assets/icones/tec-nome-python.svg" width="76" height="62" alt="Python" title="Python"> <img src="assets/icones/tec-nome-javascript.svg" width="76" height="62" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nome-githubactions.svg" width="76" height="62" alt="GitHub Actions" title="GitHub Actions"><br><br>
 <a href="https://th3usbit.github.io/curva/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver a Curva ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/curva"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código da Curva"></picture></a>
 </td>
 </tr>
@@ -59,7 +59,7 @@ Tesouro Direto com dados oficiais<br>
 <h3>Orbis</h3>
 Calendário econômico em globo 3D<br>
 <sub>Eventos no país onde acontecem, em 3 idiomas.<br>Testado em <b>3 sistemas e 3 navegadores</b>.<br>Exporta os eventos em CSV e ICS.</sub><br><br>
-<img src="assets/icones/tec-threejs.svg" width="28" height="28" alt="three.js" title="three.js"> <img src="assets/icones/tec-webgl.svg" width="28" height="28" alt="WebGL" title="WebGL"> <img src="assets/icones/tec-javascript.svg" width="28" height="28" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-python.svg" width="28" height="28" alt="Python" title="Python"><br><br>
+<img src="assets/icones/tec-nome-threejs.svg" width="76" height="62" alt="three.js" title="three.js"> <img src="assets/icones/tec-nome-webgl.svg" width="76" height="62" alt="WebGL" title="WebGL"> <img src="assets/icones/tec-nome-javascript.svg" width="76" height="62" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nome-python.svg" width="76" height="62" alt="Python" title="Python"><br><br>
 <a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Orbis ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/orbis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Orbis"></picture></a>
 </td>
 <td align="center" width="50%" valign="top">
@@ -67,7 +67,7 @@ Calendário econômico em globo 3D<br>
 <h3>Rumo ao Júnior</h3>
 Estudo para a prova de dev júnior<br>
 <sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.<br>Abre com um exemplo: semana 4, <b>64% do plano</b>.</sub><br><br>
-<img src="assets/icones/tec-javascript.svg" width="28" height="28" alt="JavaScript" title="JavaScript"> <code>SM-2</code> <img src="assets/icones/tec-playwright.svg" width="28" height="28" alt="Playwright" title="Playwright"><br><br>
+<img src="assets/icones/tec-nome-javascript.svg" width="76" height="62" alt="JavaScript" title="JavaScript"> <code>SM-2</code> <img src="assets/icones/tec-nome-playwright.svg" width="76" height="62" alt="Playwright" title="Playwright"><br><br>
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
 </td>
 </tr>
@@ -86,14 +86,14 @@ Estudo para a prova de dev júnior<br>
 <h3><img src="assets/icones/preco.svg" width="22" height="22" align="absmiddle" alt=""> Preço</h3>
 Variação de preço<br>
 <sub><b>24 ativos</b> no mesmo eixo,<br>um ponto a cada 15 minutos.<br>Mostra se o mercado se moveu junto.</sub><br><br>
-<img src="assets/icones/tec-cpp.svg" width="28" height="28" alt="C++" title="C++"> <img src="assets/icones/tec-questdb.svg" width="28" height="28" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-grafana.svg" width="28" height="28" alt="Grafana" title="Grafana">
+<img src="assets/icones/tec-nome-cpp.svg" width="76" height="62" alt="C++" title="C++"> <img src="assets/icones/tec-nome-questdb.svg" width="76" height="62" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-nome-grafana.svg" width="76" height="62" alt="Grafana" title="Grafana">
 </td>
 <td align="center" width="50%" valign="top">
 <a href="assets/painel/volatilidade.png"><img src="assets/painel/volatilidade.png" width="100%" alt="Volatilidade: comparada com o próprio histórico"></a>
 <h3><img src="assets/icones/volatilidade.svg" width="22" height="22" align="absmiddle" alt=""> Volatilidade</h3>
 Comparada com o próprio histórico<br>
 <sub>Azul baixa, verde normal,<br>laranja alta e <b>vermelho extrema</b>.<br>Cinza claro: juntando histórico.</sub><br><br>
-<img src="assets/icones/tec-rust.svg" width="28" height="28" alt="Rust" title="Rust"> <img src="assets/icones/tec-questdb.svg" width="28" height="28" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-grafana.svg" width="28" height="28" alt="Grafana" title="Grafana">
+<img src="assets/icones/tec-nome-rust.svg" width="76" height="62" alt="Rust" title="Rust"> <img src="assets/icones/tec-nome-questdb.svg" width="76" height="62" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-nome-grafana.svg" width="76" height="62" alt="Grafana" title="Grafana">
 </td>
 </tr>
 <tr>
@@ -102,14 +102,14 @@ Comparada com o próprio histórico<br>
 <h3><img src="assets/icones/livro.svg" width="22" height="22" align="absmiddle" alt=""> Livro de ofertas</h3>
 Compradores × vendedores<br>
 <sub>Nas 5 melhores ofertas de cada lado.<br><b>Acima de zero</b>, mais compra;<br>abaixo, mais venda.</sub><br><br>
-<img src="assets/icones/tec-cpp.svg" width="28" height="28" alt="C++" title="C++"> <img src="assets/icones/tec-rust.svg" width="28" height="28" alt="Rust" title="Rust"> <img src="assets/icones/tec-grafana.svg" width="28" height="28" alt="Grafana" title="Grafana">
+<img src="assets/icones/tec-nome-cpp.svg" width="76" height="62" alt="C++" title="C++"> <img src="assets/icones/tec-nome-rust.svg" width="76" height="62" alt="Rust" title="Rust"> <img src="assets/icones/tec-nome-grafana.svg" width="76" height="62" alt="Grafana" title="Grafana">
 </td>
 <td align="center" width="50%" valign="top">
 <a href="assets/painel/mensagens.png"><img src="assets/painel/mensagens.png" width="100%" alt="Dados: mensagens e negócios"></a>
 <h3><img src="assets/icones/dados.svg" width="22" height="22" align="absmiddle" alt=""> Dados</h3>
 Mensagens e negócios<br>
 <sub>O volume recebido da Coinbase<br>ao longo do dia.<br>Linhas tracejadas: <b>reinícios</b>.</sub><br><br>
-<img src="assets/icones/tec-cpp.svg" width="28" height="28" alt="C++" title="C++"> <img src="assets/icones/tec-prometheus.svg" width="28" height="28" alt="Prometheus" title="Prometheus"> <img src="assets/icones/tec-grafana.svg" width="28" height="28" alt="Grafana" title="Grafana">
+<img src="assets/icones/tec-nome-cpp.svg" width="76" height="62" alt="C++" title="C++"> <img src="assets/icones/tec-nome-prometheus.svg" width="76" height="62" alt="Prometheus" title="Prometheus"> <img src="assets/icones/tec-nome-grafana.svg" width="76" height="62" alt="Grafana" title="Grafana">
 </td>
 </tr>
 </table>
