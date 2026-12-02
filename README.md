@@ -64,9 +64,78 @@ Estudo para a vaga de dev júnior<br>
 
 <p align="center">🔒 <b>Projeto privado:</b> o repositório e o código não são públicos.</p>
 
-<p align="center">Um projeto que acompanha 24 criptoativos da Coinbase em ambiente de simulação e mostra tudo no Grafana.<br>Coleta em C++, cálculo em Rust e simulação em Java, com Redpanda, QuestDB e Prometheus.</p>
+Um projeto que acompanha 24 criptoativos da Coinbase em ambiente de simulação e mostra tudo no Grafana.
 
-<p align="center"><img src="assets/capa-painel.png" width="100%" alt="Variação de preço de 24 criptoativos ao longo de um dia, no Grafana"></p>
+
+![Variação de preço de 24 ativos ao longo de um dia](assets/painel/preco.png)
+
+Todos os ativos partem do mesmo zero. Dá para ver se o mercado se moveu junto ou se foi um ativo só.
+
+### Como o dado chega até a tela
+
+```mermaid
+flowchart LR
+  CB[Coinbase] -->|WebSocket| CPP[Coleta em C++]
+  CB -->|API REST| HI[Conferência em Rust]
+  CPP --> RP[Redpanda]
+  CPP --> QDB[(QuestDB)]
+  HI --> QDB
+  RP --> RS[Cálculo em Rust]
+  RS --> QDB
+  RS --> RP
+  RP --> JV[Simulação em Java]
+  JV --> PG[(Postgres)]
+  QDB --> GF[Grafana]
+  PG --> GF
+  PR[Prometheus] --> GF
+```
+
+### O que dá para ver
+
+#### Tendência por ativo
+
+Roxo é alta, amarelo é baixa e cinza escuro é lateral. Cinza claro é o sistema ainda juntando histórico, e espaço vazio é falta de dado.
+
+![Faixas de tendência por ativo](assets/painel/tendencia.png)
+
+#### Volatilidade por ativo
+
+Cada ativo é comparado com o próprio histórico: azul é baixa, verde normal, laranja alta e vermelho extrema.
+
+![Faixas de volatilidade por ativo](assets/painel/volatilidade.png)
+
+#### Volume de dados recebido
+
+Mensagens e negócios por segundo ao longo do dia. As linhas tracejadas marcam reinícios de serviço.
+
+![Mensagens e negócios por segundo](assets/painel/mensagens.png)
+
+#### Atraso entre a corretora e o sistema
+
+A linha amarela, a mediana dos ativos, fica perto de 100 ms. A verde mostra o pior ativo, com picos pontuais.
+
+![Atraso do feed em escala logarítmica](assets/painel/atraso.png)
+
+#### Situação do sistema
+
+Um retrato de um momento: alertas, serviços, idade da última mensagem e conferência das velas com a Coinbase.
+
+![Indicadores de situação do sistema](assets/painel/situacao.png)
+
+### Tecnologias
+
+| Parte | O que usa |
+|---|---|
+| Coleta | C++20, Boost.Beast, nlohmann/json, librdkafka |
+| Cálculo e conferência | Rust, tokio, rdkafka, serde, jiff, reqwest |
+| Simulação e auditoria | Java 21, Spring Boot |
+| Dados | Redpanda, QuestDB, Postgres, Redis, MongoDB |
+| Observabilidade | Grafana, Prometheus, Alertmanager |
+| Apoio | Python, Docker, Vault |
+
+---
+
+Projeto de estudo, em simulação. Não é recomendação de investimento.
 
 <h2 align="center">Atividade no GitHub</h2>
 
