@@ -170,8 +170,8 @@ Mensagens e negócios<br>
 
 <p align="center">
 <b>Olho de Deus:</b> pipeline de dados e pesquisa em Python e serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
-<img src="assets/icones/nuvem.svg" width="20" height="20" align="absmiddle" alt=""> <b>AWS:</b> colocar uma aplicação full stack na nuvem com EC2 ou Lambda, S3, RDS e IAM.<br>
-<img src="assets/icones/llm.svg" width="20" height="20" align="absmiddle" alt=""> <b>LLM em uma aplicação:</b> usar um modelo de linguagem no back-end, por exemplo para categorizar despesas no Fluxo.
+<b>AWS:</b> colocar uma aplicação full stack na nuvem com EC2 ou Lambda, S3, RDS e IAM.<br>
+<b>LLM em uma aplicação:</b> usar um modelo de linguagem no back-end, por exemplo para categorizar despesas no Fluxo.
 </p>
 
 <h2 align="center"><img src="assets/icones/contato.svg" width="28" height="28" align="absmiddle" alt=""> Contato</h2>
