@@ -5,8 +5,7 @@
 **Desenvolvedor Full Stack Júnior** · Bauru, SP · presencial, híbrido ou remoto
 
 <p>
-<img src="assets/icones/tec-nome-react.svg" width="88" height="72" alt="React" title="React"> <img src="assets/icones/tec-nome-nextjs.svg" width="88" height="72" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-nome-typescript.svg" width="88" height="72" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-nome-javascript.svg" width="88" height="72" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nome-nodejs.svg" width="88" height="72" alt="Node.js" title="Node.js"> <img src="assets/icones/tec-nome-python.svg" width="88" height="72" alt="Python" title="Python"> <img src="assets/icones/tec-nome-java.svg" width="88" height="72" alt="Java" title="Java"> <img src="assets/icones/tec-nome-spring.svg" width="88" height="72" alt="Spring Boot" title="Spring Boot"><br>
-<img src="assets/icones/tec-nome-cpp.svg" width="88" height="72" alt="C++" title="C++"> <img src="assets/icones/tec-nome-rust.svg" width="88" height="72" alt="Rust" title="Rust"> <img src="assets/icones/tec-nome-postgresql.svg" width="88" height="72" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/icones/tec-nome-sqlite.svg" width="88" height="72" alt="SQLite" title="SQLite"> <img src="assets/icones/tec-nome-docker.svg" width="88" height="72" alt="Docker" title="Docker"> <img src="assets/icones/tec-nome-grafana.svg" width="88" height="72" alt="Grafana" title="Grafana"> <img src="assets/icones/tec-nome-prometheus.svg" width="88" height="72" alt="Prometheus" title="Prometheus"> <img src="assets/icones/tec-nome-githubactions.svg" width="88" height="72" alt="GitHub Actions" title="GitHub Actions">
+<img src="assets/icones/tec-nome-react.svg" width="88" height="72" alt="React" title="React"> <img src="assets/icones/tec-nome-nextjs.svg" width="88" height="72" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-nome-typescript.svg" width="88" height="72" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-nome-nodejs.svg" width="88" height="72" alt="Node.js" title="Node.js"> <img src="assets/icones/tec-nome-python.svg" width="88" height="72" alt="Python" title="Python"> <img src="assets/icones/tec-nome-java.svg" width="88" height="72" alt="Java" title="Java"> <img src="assets/icones/tec-nome-cpp.svg" width="88" height="72" alt="C++" title="C++"> <img src="assets/icones/tec-nome-rust.svg" width="88" height="72" alt="Rust" title="Rust">
 </p>
 
 *Código testado, automação e IA aplicada.*
@@ -14,21 +13,6 @@
 <a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn de Matheus Bitencourt"></a>
 
 </div>
-
-<h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Sobre</h2>
-
-<p align="center">Desenvolvedor Full Stack Júnior que entrega aplicações completas, do front-end ao banco de dados. Tenho 4 projetos publicados, com código aberto e mais de 200 testes automatizados.</p>
-
-<p align="center">
-<img src="assets/icones/front.svg" width="20" height="20" align="absmiddle" alt=""> <b>Front-end:</b> React e Next.js no Fluxo; JavaScript puro, sem framework, no Rumo ao Júnior e no Orbis, com globo 3D em three.js e WebGL.<br>
-<img src="assets/icones/back.svg" width="20" height="20" align="absmiddle" alt=""> <b>Back-end e dados:</b> API em Express e TypeScript com SQLite; coletores em Python que atualizam sites estáticos pelo GitHub Actions, sem servidor.<br>
-<img src="assets/icones/sistemas.svg" width="20" height="20" align="absmiddle" alt=""> <b>Sistemas:</b> no Olho de Deus, serviços em C++20, Rust e Java 21 que se comunicam por Redpanda, com contratos testados nas três linguagens e monitoramento em Prometheus e Grafana.<br>
-<img src="assets/icones/qualidade.svg" width="20" height="20" align="absmiddle" alt=""> <b>Qualidade:</b> testes unitários, testes E2E com Playwright e CI em Ubuntu, Windows e macOS.
-</p>
-
-<p align="center">No estágio na MSTech, desenvolvi funcionalidades de ponta a ponta em Java e Angular, com PostgreSQL e RabbitMQ, e automatizei testes com Cypress, Selenium e Playwright, com CI no GitHub Actions. Uso IA no desenvolvimento (Claude Code) e valido cada entrega com testes.</p>
-
-<p align="center">Trago 2 anos de negociação de crédito com metas, que me deram comunicação clara e organização sob pressão. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e concluí 5 bootcamps.</p>
 
 <h2 align="center"><img src="assets/icones/projetos.svg" width="28" height="28" align="absmiddle" alt=""> Projetos no ar</h2>
 
@@ -72,6 +56,12 @@ Estudo para a prova de dev júnior<br>
 </td>
 </tr>
 </table>
+
+<h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Sobre</h2>
+
+<p align="center">Entrego aplicações completas, do front-end ao banco de dados, com mais de 200 testes automatizados.<br>No estágio na MSTech, desenvolvi em Java e Angular e automatizei testes. Uso IA (Claude Code) e valido cada entrega com testes.</p>
+
+<p align="center">Trago 2 anos de negociação de crédito com metas. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e concluí 5 bootcamps.</p>
 
 <h2 align="center">Olho de Deus: painel de mercado em tempo real</h2>
 
@@ -119,6 +109,9 @@ Mensagens e negócios<br>
 
 <p align="center"><img src="assets/fluxo.svg" width="100%" alt="Fluxo do dado: a Coinbase envia por WebSocket ao md-gateway em C++20; o historian em Rust consulta a API REST da Coinbase, Binance, CoinGecko e Deribit. O md-gateway publica no Redpanda, de onde o strategy-engine em Rust e o OMS em Java leem e respondem. Os dados de mercado vão para o QuestDB, as ordens para o Postgres e as métricas para o Prometheus. O Grafana lê os três."></p>
 
+<details>
+<summary><b>Detalhes técnicos: passo a passo e tecnologias</b></summary>
+
 <p align="center">1. <b>Coleta (C++20):</b> o <code>md-gateway</code> abre o WebSocket da Coinbase com Boost.Beast e lê o JSON com nlohmann/json. Monta as velas de 1 minuto, mantém o livro de ofertas e publica 6 tópicos no Redpanda com librdkafka. Também grava negócios, ticker, livro e velas direto no QuestDB.</p>
 
 <p align="center">2. <b>Conferência (Rust):</b> o <code>historian</code> busca as velas oficiais na API REST da Coinbase com reqwest, compara com as montadas ao vivo e guarda dados externos (Binance, CoinGecko, Deribit).</p>
@@ -151,6 +144,7 @@ Mensagens e negócios<br>
 <tr><td>Apoio</td><td><img src="assets/icones/tec-python.svg" width="24" height="24" alt="Python" title="Python"> <img src="assets/icones/tec-docker.svg" width="24" height="24" alt="Docker" title="Docker"> <img src="assets/icones/tec-vault.svg" width="24" height="24" alt="Vault" title="Vault"><br>Python, Docker, Vault</td></tr>
 </table>
 
+</details>
 </div>
 
 <p align="center"><sub>Projeto de estudo, em simulação.</sub></p>
