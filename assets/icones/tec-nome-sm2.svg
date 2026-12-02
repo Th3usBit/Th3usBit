@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 72" width="176" height="144" role="img" aria-label="SM-2, repetição espaçada">
+<!-- Lucide "repeat" (ISC) -->
+<rect x=".75" y=".75" width="86.5" height="70.5" rx="12" fill="#fff" stroke="#d1d9e0" stroke-width="1.5"/>
+<g transform="translate(28 11) scale(1.3333)" fill="none" stroke="#24292f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4" />
+  <path d="M3 11v-1a4 4 0 0 1 4-4h14" />
+  <path d="m7 22-4-4 4-4" />
+  <path d="M21 13v1a4 4 0 0 1-4 4H3" /></g>
+<text x="44" y="61" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1f2328" font-family="-apple-system,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">SM-2</text>
+</svg>
