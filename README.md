@@ -111,6 +111,7 @@ Mensagens e negócios<br>
 </tr>
 </table>
 
+<div align="center">
 <details>
 <summary><b>Como o dado chega até a tela</b></summary>
 
@@ -156,30 +157,40 @@ flowchart TB
   PR --> GF
 ```
 
-1. **Coleta (C++20):** o `md-gateway` abre o WebSocket da Coinbase com Boost.Beast e lê o JSON com nlohmann/json. Monta as velas de 1 minuto, mantém o livro de ofertas e publica 6 tópicos no Redpanda com librdkafka. Também grava negócios, ticker, livro e velas direto no QuestDB.
-2. **Conferência (Rust):** o `historian` busca as velas oficiais na API REST da Coinbase com reqwest, compara com as montadas ao vivo e guarda dados externos (Binance, CoinGecko, Deribit).
-3. **Cálculo (Rust + tokio):** o `strategy-engine` lê os tópicos com rdkafka, calcula tendência, volatilidade, spread e custo a cada minuto e grava o resultado na tabela `market_context`.
-4. **Simulação (Java 21 + Spring Boot):** o `OMS` recebe as intenções de ordem, simula a execução com os negócios e o livro reais e registra tudo no Postgres.
-5. **Saúde:** cada serviço expõe `/metrics`; o Prometheus coleta e o Alertmanager avisa no Telegram.
-6. **Tela:** o Grafana lê o QuestDB (pela porta compatível com Postgres), o Postgres e o Prometheus.
+<p align="center">1. <b>Coleta (C++20):</b> o <code>md-gateway</code> abre o WebSocket da Coinbase com Boost.Beast e lê o JSON com nlohmann/json. Monta as velas de 1 minuto, mantém o livro de ofertas e publica 6 tópicos no Redpanda com librdkafka. Também grava negócios, ticker, livro e velas direto no QuestDB.</p>
 
-| Quadrado | De onde vem | Quem grava |
-|---|---|---|
-| Preço | QuestDB, tabela `candles` (vela de 1 min) | md-gateway (C++) |
-| Volatilidade | QuestDB, `market_context.vol_regime` | strategy-engine (Rust) |
-| Livro de ofertas | QuestDB, `market_context.obi_5` | md-gateway calcula, strategy-engine grava |
-| Dados | Prometheus, `md_messages_total` | md-gateway (C++) |
+<p align="center">2. <b>Conferência (Rust):</b> o <code>historian</code> busca as velas oficiais na API REST da Coinbase com reqwest, compara com as montadas ao vivo e guarda dados externos (Binance, CoinGecko, Deribit).</p>
 
-| Parte | O que usa |
-|---|---|
-| Coleta | C++20, Boost.Beast, nlohmann/json, librdkafka |
-| Cálculo e conferência | Rust, tokio, rdkafka, serde, jiff, reqwest |
-| Simulação e auditoria | Java 21, Spring Boot |
-| Dados | Redpanda, QuestDB, Postgres, Redis, MongoDB |
-| Observabilidade | Grafana, Prometheus, Alertmanager |
-| Apoio | Python, Docker, Vault |
+<p align="center">3. <b>Cálculo (Rust + tokio):</b> o <code>strategy-engine</code> lê os tópicos com rdkafka, calcula tendência, volatilidade, spread e custo a cada minuto e grava o resultado na tabela <code>market_context</code>.</p>
+
+<p align="center">4. <b>Simulação (Java 21 + Spring Boot):</b> o <code>OMS</code> recebe as intenções de ordem, simula a execução com os negócios e o livro reais e registra tudo no Postgres.</p>
+
+<p align="center">5. <b>Saúde:</b> cada serviço expõe <code>/metrics</code>; o Prometheus coleta e o Alertmanager avisa no Telegram.</p>
+
+<p align="center">6. <b>Tela:</b> o Grafana lê o QuestDB (pela porta compatível com Postgres), o Postgres e o Prometheus.</p>
+
+<table align="center">
+<tr><th>Quadrado</th><th>De onde vem</th><th>Quem grava</th></tr>
+<tr><td>Preço</td><td>QuestDB, tabela <code>candles</code> (vela de 1 min)</td><td>md-gateway (C++)</td></tr>
+<tr><td>Volatilidade</td><td>QuestDB, <code>market_context.vol_regime</code></td><td>strategy-engine (Rust)</td></tr>
+<tr><td>Livro de ofertas</td><td>QuestDB, <code>market_context.obi_5</code></td><td>md-gateway calcula, strategy-engine grava</td></tr>
+<tr><td>Dados</td><td>Prometheus, <code>md_messages_total</code></td><td>md-gateway (C++)</td></tr>
+</table>
+
+<br>
+
+<table align="center">
+<tr><th>Parte</th><th>O que usa</th></tr>
+<tr><td>Coleta</td><td>C++20, Boost.Beast, nlohmann/json, librdkafka</td></tr>
+<tr><td>Cálculo e conferência</td><td>Rust, tokio, rdkafka, serde, jiff, reqwest</td></tr>
+<tr><td>Simulação e auditoria</td><td>Java 21, Spring Boot</td></tr>
+<tr><td>Dados</td><td>Redpanda, QuestDB, Postgres, Redis, MongoDB</td></tr>
+<tr><td>Observabilidade</td><td>Grafana, Prometheus, Alertmanager</td></tr>
+<tr><td>Apoio</td><td>Python, Docker, Vault</td></tr>
+</table>
 
 </details>
+</div>
 
 <p align="center"><sub>Projeto de estudo, em simulação. Não é recomendação de investimento.</sub></p>
 
