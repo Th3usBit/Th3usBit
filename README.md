@@ -25,7 +25,7 @@ React · TypeScript · Node.js · Java/Spring Boot · Python
 
 <p align="center">No estágio na MSTech, desenvolvi funcionalidades de ponta a ponta em Java e Angular, com PostgreSQL e RabbitMQ, e automatizei testes com Cypress, Selenium e Playwright, com CI no GitHub Actions. Uso IA no desenvolvimento (Claude Code) e valido cada entrega com testes.</p>
 
-<p align="center">Trago 2 anos de negociação de crédito com metas, que me deram comunicação clara e organização sob pressão. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO, concluí 5 bootcamps e busco minha primeira vaga como desenvolvedor full stack júnior.</p>
+<p align="center">Trago 2 anos de negociação de crédito com metas, que me deram comunicação clara e organização sob pressão. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e concluí 5 bootcamps.</p>
 
 <h2 align="center">Projetos no ar</h2>
 
@@ -62,7 +62,7 @@ Calendário econômico em globo 3D<br>
 <td align="center" width="50%" valign="top">
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/capa-rumo.jpg" width="100%" alt="Rumo ao Júnior"></a>
 <h3>Rumo ao Júnior</h3>
-Estudo para a vaga de dev júnior<br>
+Estudo para a prova de dev júnior<br>
 <sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.<br>Abre com um exemplo: semana 4, <b>64% do plano</b>.</sub><br><br>
 <code>JavaScript</code> <code>SM-2</code> <code>Playwright</code><br><br>
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
