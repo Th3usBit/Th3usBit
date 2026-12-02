@@ -29,7 +29,7 @@ React · TypeScript · Node.js · Java/Spring Boot · Python
 
 <h2 align="center">Projetos no ar</h2>
 
-<p align="center">Todos abrem no navegador, sem instalar nada. O código, os testes e o CI estão abertos.</p>
+<p align="center">Todos abrem no navegador, sem instalar nada. O código e os testes estão abertos, e Fluxo, Curva e Orbis rodam os testes no CI do GitHub.</p>
 
 <table align="center">
 <tr>
