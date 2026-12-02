@@ -67,7 +67,7 @@ Calendário econômico em globo 3D<br>
 <h3>Rumo ao Júnior</h3>
 Estudo para a prova de dev júnior<br>
 <sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.<br>Abre com um exemplo: semana 4, <b>64% do plano</b>.</sub><br><br>
-<img src="assets/icones/tec-nome-javascript.svg" width="76" height="62" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nome-sm2.svg" width="76" height="62" alt="SM-2, repetição espaçada" title="SM-2: repetição espaçada"> <img src="assets/icones/tec-nome-playwright.svg" width="76" height="62" alt="Playwright" title="Playwright"><br><br>
+<img src="assets/icones/tec-nome-html5.svg" width="76" height="62" alt="HTML5" title="HTML5"> <img src="assets/icones/tec-nome-css3.svg" width="76" height="62" alt="CSS3" title="CSS3"> <img src="assets/icones/tec-nome-javascript.svg" width="76" height="62" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nome-playwright.svg" width="76" height="62" alt="Playwright" title="Playwright"><br><br>
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
 </td>
 </tr>
