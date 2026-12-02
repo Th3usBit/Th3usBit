@@ -4,6 +4,8 @@
 
 **Desenvolvedor Full Stack Júnior** · Bauru, SP
 
+4 projetos no ar · 200+ testes automatizados · 160 testes E2E
+
 <p>
 <img src="assets/icones/tec-nome-react.svg" width="88" height="72" alt="React" title="React"> <img src="assets/icones/tec-nome-nextjs.svg" width="88" height="72" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-nome-typescript.svg" width="88" height="72" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-nome-nodejs.svg" width="88" height="72" alt="Node.js" title="Node.js"> <img src="assets/icones/tec-nome-python.svg" width="88" height="72" alt="Python" title="Python"> <img src="assets/icones/tec-nome-java.svg" width="88" height="72" alt="Java" title="Java"> <img src="assets/icones/tec-nome-cpp.svg" width="88" height="72" alt="C++" title="C++"> <img src="assets/icones/tec-nome-rust.svg" width="88" height="72" alt="Rust" title="Rust">
 </p>
@@ -59,13 +61,13 @@ Estudo para a prova de dev júnior<br>
 
 <h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Sobre</h2>
 
-<p align="center">Entrego aplicações completas, do front-end ao banco de dados, com mais de 200 testes automatizados.<br>No estágio na MSTech, desenvolvi em Java e Angular e automatizei testes. Uso IA (Claude Code) e valido cada entrega com testes.</p>
+<p align="center">Entrego aplicações completas, do front-end ao banco de dados, com mais de 200 testes automatizados.<br>No estágio na MSTech, desenvolvi em Java e Angular e automatizei testes com Cypress, Selenium e Playwright. Uso IA (Claude Code) e valido cada entrega com testes.</p>
 
 <p align="center">Trago 2 anos de negociação de crédito com metas. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e concluí 5 bootcamps.</p>
 
 <h2 align="center">Olho de Deus: painel de mercado em tempo real</h2>
 
-<p align="center">🔒 <b>Projeto privado:</b> o repositório e o código não são públicos.</p>
+<p align="center">🔒 <b>Projeto privado:</b> código sob demanda.</p>
 
 <p align="center">Um projeto que acompanha 24 criptoativos da Coinbase em ambiente de simulação.</p>
 
