@@ -192,7 +192,7 @@ flowchart TB
 </details>
 </div>
 
-<p align="center"><sub>Projeto de estudo, em simulação. Não é recomendação de investimento.</sub></p>
+<p align="center"><sub>Projeto de estudo, em simulação.</sub></p>
 
 <h2 align="center">Atividade no GitHub</h2>
 
