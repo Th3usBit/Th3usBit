@@ -1,0 +1,84 @@
+# Segredos e credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+*token*
+*secret*
+*senha*
+*credential*
+*api_key*.json
+cdp_api_key.json
+secrets/
+.sessao*/
+
+# Documentos pessoais (nunca no perfil público)
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*curriculo*
+*curriculum*
+*CNH*
+*CTPS*
+*contrato*
+*certificado*
+
+# Capturas, rascunhos e backups
+Captura*
+Screenshot*
+vitrine_prints/
+prints/
+rascunho*
+_p.html
+_previa.html
+*.bak
+*.old
+*.orig
+*.swp
+*.tmp
+backup*/
+*.zip
+*.7z
+*.rar
+
+# Banco de dados e logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+dist/
+build/
+coverage/
+
+# Editor e sistema
+.vscode/
+.idea/
+.claude/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
