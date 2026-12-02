@@ -197,9 +197,9 @@ flowchart TB
 <h2 align="center">Estudando agora</h2>
 
 <p align="center">
-<b>Olho de Deus:</b> construindo o pipeline de dados e pesquisa em Python e os serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
-<b>AWS:</b> colocar uma aplicação full stack na nuvem, com EC2 ou Lambda, S3, RDS e IAM.<br>
-<b>LLM dentro de um app:</b> chamar um modelo de linguagem pelo back-end de um projeto meu, por exemplo para categorizar despesas no Fluxo.
+<b>Olho de Deus:</b> pipeline de dados e pesquisa em Python e serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
+<b>AWS:</b> colocar uma aplicação full stack na nuvem com EC2 ou Lambda, S3, RDS e IAM.<br>
+<b>LLM em uma aplicação:</b> usar um modelo de linguagem no back-end, por exemplo para categorizar despesas no Fluxo.
 </p>
 
 <h2 align="center">Contato</h2>
