@@ -77,7 +77,7 @@ Estudo para a prova de dev júnior<br>
 
 <p align="center">🔒 <b>Projeto privado:</b> o repositório e o código não são públicos.</p>
 
-<p align="center">Acompanha 24 criptoativos da Coinbase em ambiente de simulação. Clique em uma imagem para ampliar.</p>
+<p align="center">Um projeto que acompanha 24 criptoativos da Coinbase em ambiente de simulação.</p>
 
 <table align="center">
 <tr>
