@@ -61,9 +61,24 @@ Estudo para a prova de dev júnior<br>
 
 <h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Sobre</h2>
 
-<p align="center">Entrego aplicações completas, do front-end ao banco de dados, com mais de 200 testes automatizados.<br>No estágio na MSTech, desenvolvi em Java e Angular e automatizei testes com Cypress, Selenium e Playwright. Uso IA (Claude Code) e valido cada entrega com testes.</p>
+<p align="center">Entrego aplicações completas, do front-end ao banco de dados, com mais de 200 testes automatizados.<br>Uso IA (Claude Code) e valido cada entrega com testes.</p>
 
 <p align="center">Trago 2 anos de negociação de crédito com metas. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e concluí 5 bootcamps.</p>
+
+<h2 align="center"><img src="assets/icones/experiencia.svg" width="28" height="28" align="absmiddle" alt=""> Experiência</h2>
+
+<p align="center"><b>MSTech Educação e Tecnologia</b> · Automação de Testes (QA)<br><sub>Estágio · fevereiro a novembro de 2026</sub></p>
+
+<p align="center">Automação de testes e qualidade de software em projetos com back-end em Java, front-end em Angular e TypeScript e CI no GitHub Actions.</p>
+
+<p align="center">
+<b>Testes automatizados:</b> suítes com Cypress, Selenium e Playwright, e mais de 100 arquivos de teste em JUnit, Jasmine e Karma.<br>
+<b>Painel de testes:</b> feito em Python, gerado a partir do código; mostra o que cada teste verifica, o último resultado no CI e onde faltam testes.<br>
+<b>CI:</b> pipeline que identifica os módulos alterados em cada pull request e roda só os testes afetados.<br>
+<b>Menos trabalho manual:</b> roteiros de teste manuais convertidos em testes automatizados no navegador.<br>
+<b>Desenvolvimento:</b> funcionalidades e correções de ponta a ponta com Java, Angular, PostgreSQL e RabbitMQ.<br>
+<b>Integração:</b> agentes entre sistemas internos e plataformas externas.
+</p>
 
 <h2 align="center">Olho de Deus: painel de mercado em tempo real</h2>
 
