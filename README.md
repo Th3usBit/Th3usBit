@@ -60,6 +60,14 @@ Estudo para a vaga de dev júnior<br>
 </tr>
 </table>
 
+<h2 align="center">Painel de mercado em tempo real</h2>
+
+<p align="center">🔒 <b>Projeto privado:</b> o repositório e o código não são públicos.</p>
+
+<p align="center">Um projeto que acompanha 24 criptoativos da Coinbase em ambiente de simulação e mostra tudo no Grafana.<br>Coleta em C++, cálculo em Rust e simulação em Java, com Redpanda, QuestDB e Prometheus.</p>
+
+<p align="center"><img src="assets/capa-painel.png" width="100%" alt="Variação de preço de 24 criptoativos ao longo de um dia, no Grafana"></p>
+
 <h2 align="center">Atividade no GitHub</h2>
 
 <p align="center">
