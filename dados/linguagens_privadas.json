@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "bytes": {
     "Batchfile": 3895,
     "C++": 389690,
@@ -11,9 +11,9 @@
     "MQL5": 5566,
     "PLpgSQL": 130169,
     "PowerShell": 366319,
-    "Python": 16905966,
-    "Rust": 832110,
-    "Shell": 344786,
+    "Python": 16919039,
+    "Rust": 867745,
+    "Shell": 352245,
     "TypeScript": 645856
   }
 }
