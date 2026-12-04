@@ -1,24 +1,19 @@
-<div align="center">
-
-# Matheus Bitencourt
-
-**Desenvolvedor Full Stack Júnior** · Bauru, SP
-
-4 projetos no ar · 200+ testes automatizados · 160 testes E2E
-
-<p>
-<img src="assets/icones/tec-nome-react.svg" width="88" height="72" alt="React" title="React"> <img src="assets/icones/tec-nome-nextjs.svg" width="88" height="72" alt="Next.js" title="Next.js"> <img src="assets/icones/tec-nome-typescript.svg" width="88" height="72" alt="TypeScript" title="TypeScript"> <img src="assets/icones/tec-nome-nodejs.svg" width="88" height="72" alt="Node.js" title="Node.js"> <img src="assets/icones/tec-nome-python.svg" width="88" height="72" alt="Python" title="Python"> <img src="assets/icones/tec-nome-java.svg" width="88" height="72" alt="Java" title="Java"> <img src="assets/icones/tec-nome-cpp.svg" width="88" height="72" alt="C++" title="C++"> <img src="assets/icones/tec-nome-rust.svg" width="88" height="72" alt="Rust" title="Rust">
+<p align="center">
+<picture>
+<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cabecalho-cel-escuro.svg">
+<source media="(max-width: 600px)" srcset="assets/cabecalho-cel.svg">
+<source media="(prefers-color-scheme: dark)" srcset="assets/cabecalho-escuro.svg">
+<img src="assets/cabecalho.svg" width="100%" alt="Matheus Bitencourt, Software Engineer | QA & Test Automation. Um terminal roda os testes do perfil: automação E2E e CI na MSTech; 4 aplicações no ar; 500+ testes automatizados; Java, TypeScript e Playwright. 4 passed.">
+</picture>
 </p>
 
-*Código testado, automação e IA aplicada.*
+<p align="center">Engenheiro de software com foco em qualidade e automação de testes,<br>com experiência em automação E2E e CI na MSTech (Playwright, Cypress, Selenium e JUnit em sistemas Java e Angular).</p>
 
-<a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn de Matheus Bitencourt"></a>
-
-</div>
+<p align="center"><a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn de Matheus Bitencourt"></a></p>
 
 <h2 align="center"><img src="assets/icones/projetos.svg" width="28" height="28" align="absmiddle" alt=""> Projetos no ar</h2>
 
-<p align="center">Todos abrem no navegador, sem instalar nada. O código e os testes estão abertos, e Fluxo, Curva e Orbis rodam os testes no CI do GitHub.</p>
+<p align="center">Todos abrem no navegador, sem instalar nada, com código e testes abertos.</p>
 
 <table align="center">
 <tr>
@@ -44,127 +39,31 @@ Tesouro Direto com dados oficiais<br>
 <a href="https://th3usbit.github.io/orbis/"><img src="https://raw.githubusercontent.com/Th3usBit/orbis/main/.github/assets/capa.jpg" width="100%" alt="Orbis"></a>
 <h3>Orbis</h3>
 Calendário econômico em globo 3D<br>
-<sub>Eventos no país onde acontecem, em 3 idiomas.<br>Testado em <b>3 sistemas e 3 navegadores</b>.<br>Exporta os eventos em CSV e ICS.</sub><br><br>
+<sub>Eventos no país onde acontecem, em 3 idiomas.<br><b>300+ verificações</b> em CI,<br>3 sistemas e 3 navegadores.</sub><br><br>
 <img src="assets/icones/tec-nome-threejs.svg" width="76" height="62" alt="three.js" title="three.js"> <img src="assets/icones/tec-nome-webgl.svg" width="76" height="62" alt="WebGL" title="WebGL"> <img src="assets/icones/tec-nome-javascript.svg" width="76" height="62" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nome-python.svg" width="76" height="62" alt="Python" title="Python"><br><br>
 <a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Orbis ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/orbis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Orbis"></picture></a>
 </td>
 <td align="center" width="50%" valign="top">
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/capa-rumo.jpg" width="100%" alt="Rumo ao Júnior"></a>
 <h3>Rumo ao Júnior</h3>
-Estudo para a prova de dev júnior<br>
-<sub>241 flashcards, 130 questões e 6 semanas.<br><b>160 testes E2E</b>, 0 falhas.<br>Abre com um exemplo: semana 4, <b>64% do plano</b>.</sub><br><br>
+Plataforma de estudos<br>
+<sub>Repetição espaçada, questões e simulados.<br><b>160 testes E2E</b> em Playwright,<br>48 de acessibilidade.</sub><br><br>
 <img src="assets/icones/tec-nome-html5.svg" width="76" height="62" alt="HTML5" title="HTML5"> <img src="assets/icones/tec-nome-css3.svg" width="76" height="62" alt="CSS3" title="CSS3"> <img src="assets/icones/tec-nome-javascript.svg" width="76" height="62" alt="JavaScript" title="JavaScript"> <img src="assets/icones/tec-nome-playwright.svg" width="76" height="62" alt="Playwright" title="Playwright"><br><br>
 <a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="32" alt="Ver o Rumo ao Júnior ao vivo"></a>&nbsp;<a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="32" alt="Código do Rumo ao Júnior"></picture></a>
 </td>
 </tr>
 </table>
 
-<h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Sobre</h2>
+<p align="center">🔒 <b>Em desenvolvimento:</b> sistema de trading quantitativo com 3 microsserviços orientados a eventos<br>(Java 21 e Spring Boot, C++, Rust, Kafka e PostgreSQL), em simulação com preços reais. Repositório privado, código sob demanda.</p>
 
-<p align="center">Entrego aplicações completas, do front-end ao banco de dados.<br>Uso IA (Claude Code) e valido cada entrega com testes.</p>
-
-<p align="center">Trago 2 anos de negociação de crédito com metas. Curso Análise e Desenvolvimento de Sistemas na UNISAGRADO e concluí 5 bootcamps.</p>
-
-<h2 align="center"><img src="assets/icones/experiencia.svg" width="28" height="28" align="absmiddle" alt=""> Experiência</h2>
-
-<p align="center"><b>MSTech Educação e Tecnologia</b> · Automação de Testes (QA)<br><sub>Estágio · fevereiro a novembro de 2026</sub></p>
-
-<p align="center">Automação de testes e qualidade de software em projetos com back-end em Java, front-end em Angular e TypeScript e CI no GitHub Actions.</p>
+<h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Stack</h2>
 
 <p align="center">
-<b>Testes automatizados:</b> suítes com Cypress, Selenium e Playwright, e mais de 100 arquivos de teste em JUnit, Jasmine e Karma.<br>
-<b>Painel de testes:</b> feito em Python, gerado a partir do código; mostra o que cada teste verifica, o último resultado no CI e onde faltam testes.<br>
-<b>CI:</b> pipeline que identifica os módulos alterados em cada pull request e roda só os testes afetados.<br>
-<b>Menos trabalho manual:</b> roteiros de teste manuais convertidos em testes automatizados no navegador.<br>
-<b>Desenvolvimento:</b> funcionalidades e correções de ponta a ponta com Java, Angular, PostgreSQL e RabbitMQ.<br>
-<b>Integração:</b> agentes entre sistemas internos e plataformas externas.
+<b>Testes:</b> Playwright · Cypress · Selenium · JUnit 5 · Mockito · Vitest · pytest · axe-core<br>
+<b>Back-end:</b> Java · Spring Boot · Node.js · Express · API REST · RabbitMQ · Kafka<br>
+<b>Front-end:</b> TypeScript · React · Next.js · Angular<br>
+<b>Dados e DevOps:</b> PostgreSQL · Redis · Docker · GitHub Actions · Linux · Prometheus · Grafana
 </p>
-
-<h2 align="center">Olho de Deus: painel de mercado em tempo real</h2>
-
-<p align="center">🔒 <b>Projeto privado:</b> código sob demanda.</p>
-
-<p align="center">Um projeto que acompanha 24 criptoativos da Coinbase em ambiente de simulação.</p>
-
-<table align="center">
-<tr>
-<td align="center" width="50%" valign="top">
-<a href="assets/painel/preco.png"><img src="assets/painel/preco.png" width="100%" alt="Preço: variação de preço"></a>
-<h3><img src="assets/icones/preco.svg" width="22" height="22" align="absmiddle" alt=""> Preço</h3>
-Variação de preço<br>
-<sub><b>24 ativos</b> no mesmo eixo,<br>um ponto a cada 15 minutos.<br>Mostra se o mercado se moveu junto.</sub><br><br>
-<img src="assets/icones/tec-nome-cpp.svg" width="76" height="62" alt="C++" title="C++"> <img src="assets/icones/tec-nome-questdb.svg" width="76" height="62" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-nome-grafana.svg" width="76" height="62" alt="Grafana" title="Grafana">
-</td>
-<td align="center" width="50%" valign="top">
-<a href="assets/painel/volatilidade.png"><img src="assets/painel/volatilidade.png" width="100%" alt="Volatilidade: comparada com o próprio histórico"></a>
-<h3><img src="assets/icones/volatilidade.svg" width="22" height="22" align="absmiddle" alt=""> Volatilidade</h3>
-Comparada com o próprio histórico<br>
-<sub>Azul baixa, verde normal,<br>laranja alta e <b>vermelho extrema</b>.<br>Cinza claro: juntando histórico.</sub><br><br>
-<img src="assets/icones/tec-nome-rust.svg" width="76" height="62" alt="Rust" title="Rust"> <img src="assets/icones/tec-nome-questdb.svg" width="76" height="62" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-nome-grafana.svg" width="76" height="62" alt="Grafana" title="Grafana">
-</td>
-</tr>
-<tr>
-<td align="center" width="50%" valign="top">
-<a href="assets/painel/livro.png"><img src="assets/painel/livro.png" width="100%" alt="Compradores e vendedores no livro de ofertas de 24 ativos"></a>
-<h3><img src="assets/icones/livro.svg" width="22" height="22" align="absmiddle" alt=""> Livro de ofertas</h3>
-Compradores × vendedores<br>
-<sub>Nas 5 melhores ofertas de cada lado.<br><b>Acima de zero</b>, mais compra;<br>abaixo, mais venda.</sub><br><br>
-<img src="assets/icones/tec-nome-cpp.svg" width="76" height="62" alt="C++" title="C++"> <img src="assets/icones/tec-nome-rust.svg" width="76" height="62" alt="Rust" title="Rust"> <img src="assets/icones/tec-nome-grafana.svg" width="76" height="62" alt="Grafana" title="Grafana">
-</td>
-<td align="center" width="50%" valign="top">
-<a href="assets/painel/mensagens.png"><img src="assets/painel/mensagens.png" width="100%" alt="Dados: mensagens e negócios"></a>
-<h3><img src="assets/icones/dados.svg" width="22" height="22" align="absmiddle" alt=""> Dados</h3>
-Mensagens e negócios<br>
-<sub>O volume recebido da Coinbase<br>ao longo do dia.<br>Linhas tracejadas: <b>reinícios</b>.</sub><br><br>
-<img src="assets/icones/tec-nome-cpp.svg" width="76" height="62" alt="C++" title="C++"> <img src="assets/icones/tec-nome-prometheus.svg" width="76" height="62" alt="Prometheus" title="Prometheus"> <img src="assets/icones/tec-nome-grafana.svg" width="76" height="62" alt="Grafana" title="Grafana">
-</td>
-</tr>
-</table>
-
-<div align="center">
-<h3 align="center">Como o dado chega até a tela</h3>
-
-<p align="center"><img src="assets/fluxo.svg" width="100%" alt="Fluxo do dado: a Coinbase envia por WebSocket ao md-gateway em C++20; o historian em Rust consulta a API REST da Coinbase, Binance, CoinGecko e Deribit. O md-gateway publica no Redpanda, de onde o strategy-engine em Rust e o OMS em Java leem e respondem. Os dados de mercado vão para o QuestDB, as ordens para o Postgres e as métricas para o Prometheus. O Grafana lê os três."></p>
-
-<details>
-<summary><b>Detalhes técnicos: passo a passo e tecnologias</b></summary>
-
-<p align="center">1. <b>Coleta (C++20):</b> o <code>md-gateway</code> abre o WebSocket da Coinbase com Boost.Beast e lê o JSON com nlohmann/json. Monta as velas de 1 minuto, mantém o livro de ofertas e publica 6 tópicos no Redpanda com librdkafka. Também grava negócios, ticker, livro e velas direto no QuestDB.</p>
-
-<p align="center">2. <b>Conferência (Rust):</b> o <code>historian</code> busca as velas oficiais na API REST da Coinbase com reqwest, compara com as montadas ao vivo e guarda dados externos (Binance, CoinGecko, Deribit).</p>
-
-<p align="center">3. <b>Cálculo (Rust + tokio):</b> o <code>strategy-engine</code> lê os tópicos com rdkafka, calcula tendência, volatilidade, spread e custo a cada minuto e grava o resultado na tabela <code>market_context</code>.</p>
-
-<p align="center">4. <b>Simulação (Java 21 + Spring Boot):</b> o <code>OMS</code> recebe as intenções de ordem, simula a execução com os negócios e o livro reais e registra tudo no Postgres.</p>
-
-<p align="center">5. <b>Saúde:</b> cada serviço expõe <code>/metrics</code>; o Prometheus coleta e o Alertmanager avisa no Telegram.</p>
-
-<p align="center">6. <b>Tela:</b> o Grafana lê o QuestDB (pela porta compatível com Postgres), o Postgres e o Prometheus.</p>
-
-<table align="center">
-<tr><th>Quadrado</th><th>De onde vem</th><th>Quem grava</th></tr>
-<tr><td>Preço</td><td>QuestDB, tabela <code>candles</code> (vela de 1 min)</td><td>md-gateway (C++)</td></tr>
-<tr><td>Volatilidade</td><td>QuestDB, <code>market_context.vol_regime</code></td><td>strategy-engine (Rust)</td></tr>
-<tr><td>Livro de ofertas</td><td>QuestDB, <code>market_context.obi_5</code></td><td>md-gateway calcula, strategy-engine grava</td></tr>
-<tr><td>Dados</td><td>Prometheus, <code>md_messages_total</code></td><td>md-gateway (C++)</td></tr>
-</table>
-
-<br>
-
-<table align="center">
-<tr><th>Parte</th><th>O que usa</th></tr>
-<tr><td>Coleta</td><td><img src="assets/icones/tec-cpp.svg" width="24" height="24" alt="C++" title="C++"><br>C++20, Boost.Beast, nlohmann/json, librdkafka</td></tr>
-<tr><td>Cálculo e conferência</td><td><img src="assets/icones/tec-rust.svg" width="24" height="24" alt="Rust" title="Rust"><br>Rust, tokio, rdkafka, serde, jiff, reqwest</td></tr>
-<tr><td>Simulação e auditoria</td><td><img src="assets/icones/tec-java.svg" width="24" height="24" alt="Java" title="Java"> <img src="assets/icones/tec-spring.svg" width="24" height="24" alt="Spring Boot" title="Spring Boot"><br>Java 21, Spring Boot</td></tr>
-<tr><td>Dados</td><td><img src="assets/icones/tec-redpanda.svg" width="24" height="24" alt="Redpanda" title="Redpanda"> <img src="assets/icones/tec-questdb.svg" width="24" height="24" alt="QuestDB" title="QuestDB"> <img src="assets/icones/tec-postgresql.svg" width="24" height="24" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/icones/tec-redis.svg" width="24" height="24" alt="Redis" title="Redis"> <img src="assets/icones/tec-mongodb.svg" width="24" height="24" alt="MongoDB" title="MongoDB"><br>Redpanda, QuestDB, Postgres, Redis, MongoDB</td></tr>
-<tr><td>Observabilidade</td><td><img src="assets/icones/tec-grafana.svg" width="24" height="24" alt="Grafana" title="Grafana"> <img src="assets/icones/tec-prometheus.svg" width="24" height="24" alt="Prometheus" title="Prometheus"><br>Grafana, Prometheus, Alertmanager</td></tr>
-<tr><td>Apoio</td><td><img src="assets/icones/tec-python.svg" width="24" height="24" alt="Python" title="Python"> <img src="assets/icones/tec-docker.svg" width="24" height="24" alt="Docker" title="Docker"> <img src="assets/icones/tec-vault.svg" width="24" height="24" alt="Vault" title="Vault"><br>Python, Docker, Vault</td></tr>
-</table>
-
-</details>
-</div>
-
-<p align="center"><sub>Projeto de estudo, em simulação.</sub></p>
 
 <h2 align="center"><img src="assets/icones/atividade.svg" width="28" height="28" align="absmiddle" alt=""> Atividade no GitHub</h2>
 
@@ -176,17 +75,3 @@ Mensagens e negócios<br>
 <img src="assets/atividade.svg" width="100%" alt="Atividade pública no GitHub: contribuições no último ano, dias ativos, pull requests, contribuições por mês e linguagens">
 </picture>
 </p>
-
-<h2 align="center"><img src="assets/icones/estudo.svg" width="28" height="28" align="absmiddle" alt=""> Estudando agora</h2>
-
-<p align="center">
-<b>Olho de Deus:</b> pipeline de dados e pesquisa em Python e serviços em C++, Rust e Java. É onde está a maior parte dos meus commits do último mês.<br>
-<b>AWS:</b> colocar uma aplicação full stack na nuvem com EC2 ou Lambda, S3, RDS e IAM.<br>
-<b>LLM em uma aplicação:</b> usar um modelo de linguagem no back-end, por exemplo para categorizar despesas no Fluxo.
-</p>
-
-<h2 align="center"><img src="assets/icones/contato.svg" width="28" height="28" align="absmiddle" alt=""> Contato</h2>
-
-<p align="center">Para conversar, me chame no LinkedIn.</p>
-
-<p align="center"><a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn de Matheus Bitencourt"></a></p>
