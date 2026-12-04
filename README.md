@@ -63,7 +63,8 @@ Plataforma de estudos<br>
 <b>Back-end:</b> Java · Spring Boot · Node.js · Express · API REST · RabbitMQ · Kafka<br>
 <b>Front-end:</b> TypeScript · React · Next.js · Angular<br>
 <b>Dados e DevOps:</b> PostgreSQL · Redis · Docker · DBeaver · GitHub Actions · Linux (Ubuntu e Debian) · VirtualBox · Prometheus · Grafana<br>
-<b>Métodos:</b> Kanban · ClickUp · Linear · Conventional Commits
+<b>Métodos:</b> Kanban · ClickUp · Linear · Conventional Commits<br>
+<b>IA no desenvolvimento:</b> Claude Code (geração e revisão de testes e código)
 </p>
 
 <h2 align="center"><img src="assets/icones/atividade.svg" width="28" height="28" align="absmiddle" alt=""> Atividade no GitHub</h2>
