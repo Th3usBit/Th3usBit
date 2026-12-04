@@ -59,10 +59,11 @@ Plataforma de estudos<br>
 <h2 align="center"><img src="assets/icones/sobre.svg" width="28" height="28" align="absmiddle" alt=""> Stack</h2>
 
 <p align="center">
-<b>Testes:</b> Playwright · Cypress · Selenium · JUnit 5 · Mockito · Vitest · pytest · axe-core<br>
+<b>Testes:</b> Playwright · Cypress · Selenium · JUnit 5 · Mockito · Vitest · pytest · Postman · axe-core<br>
 <b>Back-end:</b> Java · Spring Boot · Node.js · Express · API REST · RabbitMQ · Kafka<br>
 <b>Front-end:</b> TypeScript · React · Next.js · Angular<br>
-<b>Dados e DevOps:</b> PostgreSQL · Redis · Docker · GitHub Actions · Linux · Prometheus · Grafana
+<b>Dados e DevOps:</b> PostgreSQL · Redis · Docker · GitHub Actions · Linux · Prometheus · Grafana<br>
+<b>Métodos:</b> Kanban · ClickUp · Linear · Conventional Commits
 </p>
 
 <h2 align="center"><img src="assets/icones/atividade.svg" width="28" height="28" align="absmiddle" alt=""> Atividade no GitHub</h2>
