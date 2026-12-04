@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-<p align="center">Desenvolvedor de software com foco em qualidade e automação de testes.<br>Na MSTech, em uma plataforma Java/Spring Boot e Angular, criei um painel de testes gerado a partir do código<br>e ampliei o CI: os testes que nunca rodavam caíram de 175 para 5.</p>
+<p align="center">Desenvolvedor de software com foco em qualidade e automação de testes.<br>Na MSTech, no BlueMonitor (plataforma Java/Spring Boot e Angular), criei um painel de testes gerado a partir do código<br>e ampliei o CI: os testes que nunca rodavam caíram de 175 para 5.</p>
 
 <p align="center"><a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn de Matheus Bitencourt"></a></p>
 
