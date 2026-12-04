@@ -62,7 +62,7 @@ Plataforma de estudos<br>
 <b>Testes:</b> Playwright · Cypress · Selenium · JUnit 5 · Mockito · Vitest · pytest · Postman · axe-core<br>
 <b>Back-end:</b> Java · Spring Boot · Node.js · Express · API REST · RabbitMQ · Kafka<br>
 <b>Front-end:</b> TypeScript · React · Next.js · Angular<br>
-<b>Dados e DevOps:</b> PostgreSQL · Redis · Docker · GitHub Actions · Linux · Prometheus · Grafana<br>
+<b>Dados e DevOps:</b> PostgreSQL · Redis · Docker · DBeaver · GitHub Actions · Linux (Ubuntu e Debian) · VirtualBox · Prometheus · Grafana<br>
 <b>Métodos:</b> Kanban · ClickUp · Linear · Conventional Commits
 </p>
 
