@@ -3,11 +3,11 @@
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cabecalho-cel-escuro.svg">
 <source media="(max-width: 600px)" srcset="assets/cabecalho-cel.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/cabecalho-escuro.svg">
-<img src="assets/cabecalho.svg" width="100%" alt="Matheus Bitencourt, Software Engineer | QA & Test Automation. Um terminal roda os testes do perfil: automação E2E e CI na MSTech; 4 aplicações no ar; 500+ testes automatizados; Java, TypeScript e Playwright. 4 passed.">
+<img src="assets/cabecalho.svg" width="100%" alt="Matheus Bitencourt, Software Engineer | QA & Test Automation. Um terminal roda os testes do perfil: automação E2E e CI na MSTech; 4 aplicações no ar; testes automatizados nos 4 projetos; Java, TypeScript e Playwright. 4 passed.">
 </picture>
 </p>
 
-<p align="center">Desenvolvedor de software com foco em qualidade e automação de testes.<br>Na MSTech, no BlueMonitor (plataforma Java/Spring Boot e Angular), criei um painel de testes gerado a partir do código<br>e ampliei o CI: os testes que nunca rodavam caíram de 175 para 5.</p>
+<p align="center">Desenvolvedor de software com foco em QA e automação de testes em Java e TypeScript.<br>No estágio na MSTech, ampliei o CI no GitHub Actions para executar testes que antes ficavam de fora.</p>
 
 <p align="center"><a href="https://www.linkedin.com/in/matheus-bitencourt-5b2015445/"><img src="assets/linkedin.svg" height="32" alt="LinkedIn de Matheus Bitencourt"></a></p>
 

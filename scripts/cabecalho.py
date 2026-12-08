@@ -1,7 +1,7 @@
 # Gera assets/cabecalho*.svg (claro/escuro, computador/celular). Uso: python scripts/cabecalho.py assets
 import sys, pathlib
 dest = pathlib.Path(sys.argv[1])
-LINHAS = ["automação E2E e CI na MSTech", "4 aplicações no ar", "500+ testes automatizados", "Java · TypeScript · Playwright"]
+LINHAS = ["automação E2E e CI na MSTech", "4 aplicações no ar", "testes automatizados nos 4 projetos", "Java · TypeScript · Playwright"]
 TEMAS = {"": dict(bg="#ffffff", borda="#d0d7de", ink="#1f2328", sub="#59636e", term="#f6f8fa", prompt="#0969da", ok="#1a7f37", dim="#59636e"),
          "-escuro": dict(bg="#0d1117", borda="#30363d", ink="#e6edf3", sub="#9198a1", term="#161b22", prompt="#4493f8", ok="#3fb950", dim="#9198a1")}
 FONT = "font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="350" viewBox="0 0 420 350" role="img" aria-labelledby="t d">
 <title id="t">Matheus Bitencourt, Software Engineer, QA e Test Automation</title>
-<desc id="d">Um terminal roda os testes do perfil: automação E2E e CI na MSTech; 4 aplicações no ar; 500+ testes automatizados; Java · TypeScript · Playwright. 4 passed.</desc>
+<desc id="d">Um terminal roda os testes do perfil: automação E2E e CI na MSTech; 4 aplicações no ar; testes automatizados nos 4 projetos; Java · TypeScript · Playwright. 4 passed.</desc>
 <style>.l{opacity:0;animation:a .35s ease-out forwards}@keyframes a{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}.c{animation:none}}</style>
 <rect x=".5" y=".5" width="419" height="349" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <text x="24" y="44" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700;font-size:30px" fill="#1f2328">Matheus Bitencourt</text>
@@ -12,7 +12,7 @@
 <text x="32" y="150" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px"><tspan fill="#0969da">$</tspan><tspan fill="#1f2328"> npx playwright test perfil</tspan></text>
 <text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;animation-delay:0.50s" x="44" y="178"><tspan fill="#1a7f37">✓</tspan><tspan fill="#1f2328"> automação E2E e CI na MSTech</tspan></text>
 <text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;animation-delay:0.95s" x="44" y="206"><tspan fill="#1a7f37">✓</tspan><tspan fill="#1f2328"> 4 aplicações no ar</tspan></text>
-<text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;animation-delay:1.40s" x="44" y="234"><tspan fill="#1a7f37">✓</tspan><tspan fill="#1f2328"> 500+ testes automatizados</tspan></text>
+<text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;animation-delay:1.40s" x="44" y="234"><tspan fill="#1a7f37">✓</tspan><tspan fill="#1f2328"> testes automatizados nos 4 projetos</tspan></text>
 <text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;animation-delay:1.85s" x="44" y="262"><tspan fill="#1a7f37">✓</tspan><tspan fill="#1f2328"> Java · TypeScript · Playwright</tspan></text>
 <text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;animation-delay:2.30s" x="32" y="296"><tspan fill="#1a7f37" font-weight="700">4 passed</tspan><tspan fill="#59636e"> (1.8s)</tspan></text>
 <rect class="c" x="32" y="308" width="8" height="15" fill="#59636e"/>
