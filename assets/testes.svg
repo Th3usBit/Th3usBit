@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 32" width="90" height="32" role="img" aria-label="Testes">
-  <title>Testes</title>
-  <style>text{font-family:-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
-  <rect x=".5" y=".5" width="89" height="31" rx="6" fill="#f6f8fa" stroke="#d1d9e0"/>
-  <path transform="translate(-4 0)" d="M15 16.5l5 5 10-11" fill="none" stroke="#59636e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <text transform="translate(-4 0)" x="40" y="21" font-size="14" font-weight="600" fill="#1f2328">Testes</text>
-</svg>

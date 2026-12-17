@@ -33,7 +33,7 @@
 <p align="center"><sub>Java 21 · Spring Boot · TypeScript · React</sub></p>
 <p align="center">Optei por um site estático, que dispensa servidor. Um programa em Java reúne cinco fontes públicas e gera os arquivos. Se uma coleta é interrompida, o último mapa válido continua no ar.</p>
 <p align="center"><b>401 testes no CI</b>, em JUnit 5, Vitest e Playwright. Neles, comparo os números da tela com os dados de origem.</p>
-<p align="center"><a href="https://th3usbit.github.io/mosaico/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Mosaico ao vivo"></a> <a href="https://github.com/Th3usBit/mosaico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Mosaico"></picture></a> <a href="https://github.com/Th3usBit/mosaico/actions/workflows/ci.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/testes-escuro.svg"><img src="assets/testes.svg" height="28" alt="Testes do Mosaico"></picture></a></p>
+<p align="center"><a href="https://th3usbit.github.io/mosaico/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Mosaico ao vivo"></a> <a href="https://github.com/Th3usBit/mosaico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Mosaico"></picture></a></p>
 </td></tr>
 </table>
 
@@ -49,7 +49,7 @@
 <p align="center"><sub>JavaScript · HTML · CSS · Playwright</sub></p>
 <p align="center">Implementei como função pura o SM-2, algoritmo de repetição espaçada que agenda os 241 flashcards conforme cada resposta.</p>
 <p align="center"><b>160 testes de ponta a ponta (E2E)</b> em Playwright, 48 deles de acessibilidade. Simulo o relógio para conferir os 25 minutos do pomodoro.</p>
-<p align="center"><a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Rumo ao Júnior ao vivo"></a> <a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Rumo ao Júnior"></picture></a> <a href="https://github.com/Th3usBit/rumo-ao-junior/tree/main/testes/e2e"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/testes-escuro.svg"><img src="assets/testes.svg" height="28" alt="Testes do Rumo ao Júnior"></picture></a></p>
+<p align="center"><a href="https://th3usbit.github.io/rumo-ao-junior/?demo"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Rumo ao Júnior ao vivo"></a> <a href="https://github.com/Th3usBit/rumo-ao-junior"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Rumo ao Júnior"></picture></a></p>
 </td></tr>
 </table>
 
@@ -65,7 +65,7 @@
 <p align="center"><sub>JavaScript · three.js · WebGL · Python</sub></p>
 <p align="center">Cada fonte dá um nome e um horário ao mesmo evento. Para unir os registros, escrevi um coletor em Python que compara país, horário, período e título.</p>
 <p align="center"><b>410 verificações no CI</b>: testo regras e dados em Linux, Windows e macOS, e a interface em Chromium e WebKit.</p>
-<p align="center"><a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Orbis ao vivo"></a> <a href="https://github.com/Th3usBit/orbis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Orbis"></picture></a> <a href="https://github.com/Th3usBit/orbis/actions/workflows/ci.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/testes-escuro.svg"><img src="assets/testes.svg" height="28" alt="Testes do Orbis"></picture></a></p>
+<p align="center"><a href="https://th3usbit.github.io/orbis/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Orbis ao vivo"></a> <a href="https://github.com/Th3usBit/orbis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Orbis"></picture></a></p>
 </td></tr>
 </table>
 
@@ -81,7 +81,7 @@
 <p align="center"><sub>Python · JavaScript · GitHub Actions</sub></p>
 <p align="center">Escrevi o motor que calcula o preço de 8 tipos de título. A publicação depende dele: os dados vão ao ar quando a conta do dia fecha com os preços oficiais.</p>
 <p align="center"><b>66 testes antes de cada publicação</b>. Nos prefixados, o cálculo fecha ao centavo com o preço oficial.</p>
-<p align="center"><a href="https://th3usbit.github.io/curva/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver a Curva ao vivo"></a> <a href="https://github.com/Th3usBit/curva"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código da Curva"></picture></a> <a href="https://github.com/Th3usBit/curva/actions/workflows/pages.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/testes-escuro.svg"><img src="assets/testes.svg" height="28" alt="Testes da Curva"></picture></a></p>
+<p align="center"><a href="https://th3usbit.github.io/curva/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver a Curva ao vivo"></a> <a href="https://github.com/Th3usBit/curva"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código da Curva"></picture></a></p>
 </td></tr>
 </table>
 
@@ -97,7 +97,7 @@
 <p align="center"><sub>TypeScript · Next.js · Express · SQLite</sub></p>
 <p align="center">Separei a interface da origem dos dados com um contrato único. Assim, a mesma tela funciona com a API em Express ou direto no navegador.</p>
 <p align="center"><b>37 testes no CI</b>: 18 na API, com Supertest, e 19 na interface, com Testing Library.</p>
-<p align="center"><a href="https://th3usbit.github.io/fluxo-controle-financeiro/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Fluxo ao vivo"></a> <a href="https://github.com/Th3usBit/fluxo-controle-financeiro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Fluxo"></picture></a> <a href="https://github.com/Th3usBit/fluxo-controle-financeiro/actions/workflows/ci.yml"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/testes-escuro.svg"><img src="assets/testes.svg" height="28" alt="Testes do Fluxo"></picture></a></p>
+<p align="center"><a href="https://th3usbit.github.io/fluxo-controle-financeiro/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Fluxo ao vivo"></a> <a href="https://github.com/Th3usBit/fluxo-controle-financeiro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Fluxo"></picture></a></p>
 </td></tr>
 </table>
 
