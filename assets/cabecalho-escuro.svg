@@ -1,20 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="t d">
-<title id="t">Matheus Bitencourt, Software Engineer, QA e Test Automation</title>
-<desc id="d">Um terminal roda os testes do perfil: automação E2E e CI na MSTech; 4 aplicações no ar; testes automatizados nos 4 projetos; Java · TypeScript · Playwright. 4 passed.</desc>
-<style>.l{opacity:0;animation:a .35s ease-out forwards}@keyframes a{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.l{animation:none;opacity:1}.c{animation:none}}</style>
-<rect x=".5" y=".5" width="899" height="259" rx="12" fill="#0d1117" stroke="#30363d"/>
-<text x="40" y="110" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700;font-size:40px" fill="#e6edf3">Matheus Bitencourt</text>
-<text x="40" y="146" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:19px" fill="#9198a1">Software Engineer | QA &amp; Test Automation</text>
-<text x="40" y="180" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px" fill="#9198a1">Bauru, SP · Brasil</text>
-<rect x="450" y="24" width="426" height="212" rx="8" fill="#161b22" stroke="#30363d"/>
-<circle cx="468" cy="40" r="5" fill="#ff5f57"/>
-<circle cx="484" cy="40" r="5" fill="#febc2e"/>
-<circle cx="500" cy="40" r="5" fill="#28c840"/>
-<text x="466" y="74" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px"><tspan fill="#4493f8">$</tspan><tspan fill="#e6edf3"> npx playwright test perfil</tspan></text>
-<text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;animation-delay:0.50s" x="478" y="101"><tspan fill="#3fb950">✓</tspan><tspan fill="#e6edf3"> automação E2E e CI na MSTech</tspan></text>
-<text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;animation-delay:0.95s" x="478" y="128"><tspan fill="#3fb950">✓</tspan><tspan fill="#e6edf3"> 4 aplicações no ar</tspan></text>
-<text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;animation-delay:1.40s" x="478" y="155"><tspan fill="#3fb950">✓</tspan><tspan fill="#e6edf3"> testes automatizados nos 4 projetos</tspan></text>
-<text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;animation-delay:1.85s" x="478" y="182"><tspan fill="#3fb950">✓</tspan><tspan fill="#e6edf3"> Java · TypeScript · Playwright</tspan></text>
-<text class="l" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;animation-delay:2.30s" x="466" y="215"><tspan fill="#3fb950" font-weight="700">4 passed</tspan><tspan fill="#9198a1"> (1.8s)</tspan></text>
-<rect class="c" x="466" y="227" width="8" height="15" fill="#9198a1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="288" viewBox="0 0 850 288" role="img" aria-labelledby="t d">
+<title id="t">Matheus Bitencourt, Software Engineer | QA &amp; Test Automation</title>
+<desc id="d">Matheus Bitencourt, Software Engineer | QA &amp; Test Automation. Java · TypeScript · Playwright. Bauru, SP · Brasil. Projetos: Mosaico, bolsa brasileira; Rumo ao Júnior, estudo para devs; Orbis, economia global; Curva, Tesouro Direto; Fluxo, finanças pessoais.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}</style>
+<text x="425.0" y="40" text-anchor="middle" font-size="42" font-weight="700" fill="#f0f6fc">Matheus Bitencourt</text>
+<text x="425.0" y="76" text-anchor="middle" font-size="19" font-weight="600" fill="#f0f6fc">Software Engineer | QA &amp; Test Automation</text>
+<text x="425.0" y="105" text-anchor="middle" font-size="16" font-weight="400" fill="#9198a1">Java · TypeScript · Playwright</text>
+<text x="425.0" y="130" text-anchor="middle" font-size="16" font-weight="400" fill="#9198a1">Bauru, SP · Brasil</text>
+<rect x="0" y="156" width="246" height="132" fill="#966400"/>
+<text x="123.0" y="220.0" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Mosaico</text>
+<text x="123.0" y="242.0" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">Bolsa brasileira</text>
+<rect x="250" y="156" width="298" height="64" fill="#2568bf"/>
+<text x="399.0" y="186.0" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Rumo ao Júnior</text>
+<text x="399.0" y="208.0" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">Estudo para devs</text>
+<rect x="250" y="224" width="298" height="64" fill="#0b3f82"/>
+<text x="399.0" y="254.0" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Orbis</text>
+<text x="399.0" y="276.0" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">Economia global</text>
+<rect x="552" y="156" width="298" height="64" fill="#ad3f1c"/>
+<text x="701.0" y="186.0" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Curva</text>
+<text x="701.0" y="208.0" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">Tesouro Direto</text>
+<rect x="552" y="224" width="298" height="64" fill="#047a52"/>
+<text x="701.0" y="254.0" text-anchor="middle" font-size="19" font-weight="700" fill="#ffffff">Fluxo</text>
+<text x="701.0" y="276.0" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">Finanças pessoais</text>
 </svg>

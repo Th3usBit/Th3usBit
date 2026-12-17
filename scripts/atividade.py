@@ -136,27 +136,7 @@ def svg(d, t, celular):
         add(f'<text x="{x + larg / 2:.1f}" y="{base + 17}" font-size="12" fill="{t["mudo"]}" text-anchor="middle">{m}</text>')
         if i == n - 1 and d.get("mes_atual"):
             add(f'<text x="{x + larg / 2:.1f}" y="{base + 30}" font-size="10" fill="{t["mudo"]}" text-anchor="middle">(até agora)</text>')
-    # linguagens
-    ly = base + 46
-    add(f'<text x="{24 if celular else 32}" y="{ly}" font-size="13" font-weight="600" fill="{t["txt"]}">Linguagens de programação nos meus repositórios</text>')
-    bx, bw, by = (24 if celular else 32), W - (48 if celular else 64), ly + 12
-    add(f'<clipPath id="barra"><rect x="{bx}" y="{by}" width="{bw}" height="10" rx="5"/></clipPath><g clip-path="url(#barra)">')
-    x = bx
-    for ling, frac in d["langs"]:
-        w = bw * frac
-        add(f'<rect x="{x:.1f}" y="{by}" width="{w + 0.5:.1f}" height="10" fill="{COR_LING.get(ling, t["mudo"])}"/>')
-        x += w
-    add("</g>")
-    lx, lyy = bx, by + 32
-    for ling, frac in d["langs"]:
-        rot = f"{ling} {frac * 100:.0f}%".replace(".", ",")
-        w_rot = 18 + len(rot) * 7.2
-        if lx + w_rot > bx + bw:
-            lx, lyy = bx, lyy + 20
-        add(f'<circle cx="{lx + 5}" cy="{lyy - 4}" r="5" fill="{COR_LING.get(ling, t["mudo"])}"/>')
-        add(f'<text x="{lx + 15}" y="{lyy}" font-size="12" fill="{t["mudo"]}">{rot}</text>')
-        lx += w_rot + 14
-    H = lyy + 34
+    H = base + 66
     add(f'<text x="{W - (24 if celular else 32)}" y="{H - 12}" font-size="11" fill="{t["mudo"]}" text-anchor="end">'
         f'Atualizado em {d["atualizado"]} · dados da API do GitHub</text>')
     topo = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{alt}">',
