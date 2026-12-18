@@ -1,19 +1,19 @@
 {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "bytes": {
     "Batchfile": 3895,
     "C++": 390806,
     "CMake": 4147,
-    "Dockerfile": 19306,
+    "Dockerfile": 19806,
     "Java": 848359,
     "JavaScript": 681431,
-    "Jupyter Notebook": 2291543,
+    "Jupyter Notebook": 2297101,
     "MQL5": 5566,
     "PLpgSQL": 134364,
-    "PowerShell": 391648,
-    "Python": 17682893,
-    "Rust": 943215,
-    "Shell": 443098,
+    "PowerShell": 391828,
+    "Python": 17763474,
+    "Rust": 1023219,
+    "Shell": 443504,
     "TypeScript": 645856
   }
 }
