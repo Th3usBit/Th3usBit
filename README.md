@@ -24,7 +24,7 @@
 <table align="center">
 <tr><td align="center" width="100%">
 <h3 align="center">Mosaico</h3>
-<p align="center">A bolsa brasileira (B3) em uma tela: mais de 1.500 ações, FIIs, ETFs e BDRs, com tamanho pelo valor negociado e cor pela variação do dia.</p>
+<p align="center">A bolsa brasileira (B3) em uma tela: mais de 1.800 ações, FIIs, ETFs e BDRs, com tamanho pelo valor negociado e cor pela variação do dia.</p>
 </td></tr>
 <tr><td align="center" width="100%">
 <a href="https://th3usbit.github.io/mosaico/"><img src="https://raw.githubusercontent.com/Th3usBit/mosaico/main/docs/capa.jpg" width="520" alt="Tela do Mosaico: mapa da B3 com um bloco por ativo, resumo do dia e detalhe de uma empresa"></a>
@@ -133,7 +133,8 @@
 <table align="center">
 <tr><th align="center" width="30%">Onde</th><th align="center" width="70%">Atividades</th></tr>
 <tr><td align="center"><b>MSTech Educação e Tecnologia</b><br>Estágio, de fevereiro a novembro de 2026</td><td align="center">Entreguei uma funcionalidade de ponta a ponta, com RabbitMQ, PostgreSQL e Angular.<br><br>Automatizei testes E2E e de regressão com Playwright, Cypress e Selenium.<br><br>Escrevi testes unitários e de integração com JUnit, de front-end com Jasmine e Karma e de API com Postman.<br><br>Trabalhei por pull request, com revisão de código e testes no CI.</td></tr>
-<tr><td align="center"><b>UNISAGRADO</b></td><td align="center">Tecnologia em Análise e Desenvolvimento de Sistemas, em andamento</td></tr>
+<tr><td align="center"><b>Paschoalotto Serviços Financeiros</b><br>Operação Santander, de maio de 2023 a maio de 2025</td><td align="center">Negociei e renegociei dívidas de clientes por telefone e WhatsApp, em operação orientada a metas e indicadores.<br><br>Registrei e validei dados financeiros sensíveis em sistemas corporativos.</td></tr>
+<tr><td align="center"><b>UNISAGRADO</b></td><td align="center">Tecnologia em Análise e Desenvolvimento de Sistemas, em andamento<br><br>5 bootcamps de 200 h: Desenvolvimento e Projeto de Sistemas, Business Intelligence e Big Data, Inteligência Artificial, Análise de Sistemas e Banco de Dados, e Web Responsivo<br><br>Cursos livres: Scrum, Comunicação e Escrita, Fundamentos do Inglês, Atitude Empreendedora e Coach e Carreira</td></tr>
 </table>
 
 <hr>
@@ -146,9 +147,9 @@
 <tr><td align="center"><b>Linguagens</b></td><td align="center">Java · TypeScript · JavaScript · Python · SQL</td></tr>
 <tr><td align="center"><b>Back-end</b></td><td align="center">Spring Boot · Node.js · Express · API REST · RabbitMQ · Kafka</td></tr>
 <tr><td align="center"><b>Front-end</b></td><td align="center">React · Next.js · Angular · HTML · CSS · acessibilidade (WCAG)</td></tr>
-<tr><td align="center"><b>Dados</b></td><td align="center">PostgreSQL · SQLite · Redis</td></tr>
+<tr><td align="center"><b>Dados</b></td><td align="center">PostgreSQL · SQLite · Redis · MongoDB · Power BI</td></tr>
 <tr><td align="center"><b>DevOps</b></td><td align="center">GitHub Actions · Docker · Linux (Ubuntu e Debian) · Prometheus · Grafana</td></tr>
-<tr><td align="center"><b>Métodos</b></td><td align="center">Kanban · Conventional Commits</td></tr>
+<tr><td align="center"><b>Métodos</b></td><td align="center">Scrum · Kanban · Conventional Commits</td></tr>
 <tr><td align="center"><b>IA</b></td><td align="center">Uso o Claude Code para gerar e revisar testes e código, e confiro o resultado com testes automatizados</td></tr>
 </table>
 
