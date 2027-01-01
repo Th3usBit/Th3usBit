@@ -3,7 +3,7 @@
 <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cabecalho-cel-escuro.svg">
 <source media="(max-width: 600px)" srcset="assets/cabecalho-cel.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/cabecalho-escuro.svg">
-<img src="assets/cabecalho.svg" width="100%" alt="Matheus Bitencourt, Software Engineer | QA & Test Automation. Java, TypeScript e Playwright. Bauru, SP, Brasil. Projetos: Mosaico, bolsa brasileira; Rumo ao Júnior, estudo para devs; Orbis, economia global; Curva, Tesouro Direto; Fluxo, finanças pessoais.">
+<img src="assets/cabecalho.svg" width="100%" alt="Matheus Bitencourt, Software Engineer | QA & Test Automation. Java, TypeScript e Playwright. Bauru, SP, Brasil. Projetos: Calorama, bolsa brasileira; Rumo ao Júnior, estudo para devs; Orbis, economia global; Curva, Tesouro Direto; Fluxo, finanças pessoais.">
 </picture>
 </h1>
 
@@ -23,17 +23,17 @@
 
 <table align="center">
 <tr><td align="center" width="100%">
-<h3 align="center">Mosaico</h3>
+<h3 align="center">Calorama</h3>
 <p align="center">A bolsa brasileira (B3) em uma tela: mais de 1.800 ações, FIIs, ETFs e BDRs, com tamanho pelo valor negociado e cor pela variação do dia.</p>
 </td></tr>
 <tr><td align="center" width="100%">
-<a href="https://th3usbit.github.io/mosaico/"><img src="https://raw.githubusercontent.com/Th3usBit/mosaico/main/docs/capa.jpg" width="520" alt="Tela do Mosaico: mapa da B3 com um bloco por ativo, resumo do dia e detalhe de uma empresa"></a>
+<a href="https://th3usbit.github.io/mosaico/"><img src="https://raw.githubusercontent.com/Th3usBit/mosaico/main/docs/capa-calorama.png" width="520" alt="Tela do Calorama: mapa da B3 com um bloco por ativo, resumo do dia e detalhe de uma empresa"></a>
 </td></tr>
 <tr><td align="center" width="100%">
 <p align="center"><sub>Java 21 · Spring Boot · TypeScript · React</sub></p>
 <p align="center">Optei por um site estático, que dispensa servidor. Um programa em Java reúne cinco fontes públicas e gera os arquivos. Se uma coleta é interrompida, o último mapa válido continua no ar.</p>
 <p align="center"><b>401 testes no CI</b>, em JUnit 5, Vitest e Playwright. Neles, comparo os números da tela com os dados de origem.</p>
-<p align="center"><a href="https://th3usbit.github.io/mosaico/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Mosaico ao vivo"></a> <a href="https://github.com/Th3usBit/mosaico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Mosaico"></picture></a></p>
+<p align="center"><a href="https://th3usbit.github.io/mosaico/"><img src="assets/ver-ao-vivo.svg" height="28" alt="Ver o Calorama ao vivo"></a> <a href="https://github.com/Th3usBit/mosaico"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codigo-escuro.svg"><img src="assets/codigo.svg" height="28" alt="Código do Calorama"></picture></a></p>
 </td></tr>
 </table>
 
@@ -118,11 +118,11 @@
 
 <table align="center">
 <tr><th align="center" width="30%">O que protejo</th><th align="center" width="70%">Como confiro</th></tr>
-<tr><td align="center"><b>Regras e cálculos</b></td><td align="center">Comparo o resultado com valores esperados, limites e entradas inválidas em testes unitários<br><a href="https://github.com/Th3usBit/mosaico/tree/main/tests">Mosaico: JUnit 5 e Vitest</a></td></tr>
+<tr><td align="center"><b>Regras e cálculos</b></td><td align="center">Comparo o resultado com valores esperados, limites e entradas inválidas em testes unitários<br><a href="https://github.com/Th3usBit/mosaico/tree/main/tests">Calorama: JUnit 5 e Vitest</a></td></tr>
 <tr><td align="center"><b>Contrato da API</b></td><td align="center">Confiro códigos de resposta, validação, filtros e totais<br><a href="https://github.com/Th3usBit/fluxo-controle-financeiro/tree/main/server/tests">Fluxo: testes da API</a></td></tr>
-<tr><td align="center"><b>Jornada de quem usa</b></td><td align="center">Percorro o caminho completo em Playwright, do primeiro clique ao resultado<br><a href="https://github.com/Th3usBit/mosaico/blob/main/tests/e2e/journey.spec.ts">Mosaico: jornada do usuário</a></td></tr>
+<tr><td align="center"><b>Jornada de quem usa</b></td><td align="center">Percorro o caminho completo em Playwright, do primeiro clique ao resultado<br><a href="https://github.com/Th3usBit/mosaico/blob/main/tests/e2e/journey.spec.ts">Calorama: jornada do usuário</a></td></tr>
 <tr><td align="center"><b>Acesso para todas as pessoas</b></td><td align="center">Verifico com axe-core as regras da WCAG, padrão internacional de acessibilidade, e testo teclado e foco<br><a href="https://github.com/Th3usBit/rumo-ao-junior/blob/main/testes/e2e/acessibilidade.spec.ts">Rumo ao Júnior: acessibilidade</a></td></tr>
-<tr><td align="center"><b>Números corretos</b></td><td align="center">Comparo a tela com a origem dos dados, e o cálculo com o preço oficial<br><a href="https://github.com/Th3usBit/mosaico/blob/main/tests/e2e/integrity.spec.ts">Mosaico: tela e dados</a> · <a href="https://github.com/Th3usBit/curva/blob/main/tests/test_dados_e_modelo.py">Curva: preços oficiais</a></td></tr>
+<tr><td align="center"><b>Números corretos</b></td><td align="center">Comparo a tela com a origem dos dados, e o cálculo com o preço oficial<br><a href="https://github.com/Th3usBit/mosaico/blob/main/tests/e2e/integrity.spec.ts">Calorama: tela e dados</a> · <a href="https://github.com/Th3usBit/curva/blob/main/tests/test_dados_e_modelo.py">Curva: preços oficiais</a></td></tr>
 <tr><td align="center"><b>Resposta a imprevistos</b></td><td align="center">Simulo arquivo inválido, erro de rede e perda do contexto gráfico (WebGL)<br><a href="https://github.com/Th3usBit/rumo-ao-junior/blob/main/testes/e2e/dados.spec.ts">Rumo ao Júnior: dados</a> · <a href="https://github.com/Th3usBit/orbis/blob/main/tests/ui.test.mjs">Orbis: interface</a></td></tr>
 </table>
 

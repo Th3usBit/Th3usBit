@@ -5,7 +5,7 @@ dest = pathlib.Path(sys.argv[1])
 NOME, CARGO = "Matheus Bitencourt", "Software Engineer | QA & Test Automation"
 TECS, LOCAL = "Java · TypeScript · Playwright", "Bauru, SP · Brasil"
 # nome, o que é, cor do projeto, cor do texto
-PROJETOS = [("Mosaico", "Bolsa brasileira", "#966400", "#ffffff"),
+PROJETOS = [("Calorama", "Bolsa brasileira", "#966400", "#ffffff"),
             ("Rumo ao Júnior", "Estudo para devs", "#2568bf", "#ffffff"),
             ("Orbis", "Economia global", "#0b3f82", "#ffffff"),
             ("Curva", "Tesouro Direto", "#ad3f1c", "#ffffff"),
